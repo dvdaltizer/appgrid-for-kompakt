@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Claude's spark in the Kompakt's own icon style: the same rounded-square outline
+     as the ChatGPT tile, with twelve uneven tapered rays meeting in the middle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Mudita's own tile outline (from its 81x81 app icons), scaled like the Mudita-artwork tiles so every tile
+         has the same line weight and corner radius. -->
+    <group android:translateX="18.4" android:translateY="18.4" android:scaleX="0.879" android:scaleY="0.879">
+        <path android:fillColor="#000000" android:fillType="evenOdd"
+            android:pathData="M19.25,2.5C9.999,2.5 2.5,9.999 2.5,19.25V61.75C2.5,71.001 9.999,78.5 19.25,78.5H61.75C71.001,78.5 78.5,71.001 78.5,61.75V19.25C78.5,9.999 71.001,2.5 61.75,2.5H19.25ZM0,19.25C0,8.619 8.619,0 19.25,0H61.75C72.382,0 81,8.619 81,19.25V61.75C81,72.382 72.382,81 61.75,81H19.25C8.619,81 0,72.382 0,61.75V19.25Z" />
+    </group>
+    <path android:fillColor="#000000" android:fillType="nonZero"
+        android:pathData="M56.22,54.38 L54.26,36.96 A1.15,1.15 0 0 0 51.96,37.08 L51.83,54.61 Z M55.54,55.64 L63.62,41.79 A1.15,1.15 0 0 0 61.71,40.51 L51.90,53.18 Z M54.78,56.12 L68.46,45.98 A1.15,1.15 0 0 0 67.21,44.05 L52.38,52.43 Z M53.35,56.16 L68.38,56.16 A1.15,1.15 0 0 0 68.54,53.86 L53.65,51.77 Z M52.56,55.73 L68.63,62.74 A1.15,1.15 0 0 0 69.67,60.69 L54.55,51.81 Z M51.80,54.52 L59.54,67.99 A1.15,1.15 0 0 0 61.61,66.98 L55.76,52.59 Z M51.78,53.62 L53.72,70.54 A1.15,1.15 0 0 0 56.01,70.42 L56.17,53.39 Z M52.46,52.36 L44.38,66.21 A1.15,1.15 0 0 0 46.29,67.49 L56.10,54.82 Z M53.22,51.88 L39.12,62.29 A1.15,1.15 0 0 0 40.37,64.22 L55.62,55.57 Z M54.65,51.84 L39.62,51.84 A1.15,1.15 0 0 0 39.46,54.14 L54.35,56.23 Z M55.44,52.27 L40.27,45.71 A1.15,1.15 0 0 0 39.22,47.76 L53.45,56.19 Z M56.20,53.48 L48.46,40.01 A1.15,1.15 0 0 0 46.39,41.02 L52.24,55.41 Z" />
+</vector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mudita's tile (2.3 line, radius 16, the mudita-app-icons frame) holding four small tiles, two by two: the app
+     screen in miniature. The glyph is 35 units across, its lines the tile's weight. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#000000" android:strokeWidth="2.3"
+        android:pathData="M35.6,19.6 H72.4 A16,16 0 0 1 88.4,35.6 V72.4 A16,16 0 0 1 72.4,88.4 H35.6 A16,16 0 0 1 19.6,72.4 V35.6 A16,16 0 0 1 35.6,19.6 Z" />
+    <path android:strokeColor="#000000" android:strokeWidth="2.3" android:strokeLineJoin="round"
+        android:pathData="M40.5,36.5 H46.5 A4,4 0 0 1 50.5,40.5 V46.5 A4,4 0 0 1 46.5,50.5 H40.5 A4,4 0 0 1 36.5,46.5 V40.5 A4,4 0 0 1 40.5,36.5 Z
+            M61.5,36.5 H67.5 A4,4 0 0 1 71.5,40.5 V46.5 A4,4 0 0 1 67.5,50.5 H61.5 A4,4 0 0 1 57.5,46.5 V40.5 A4,4 0 0 1 61.5,36.5 Z
+            M40.5,57.5 H46.5 A4,4 0 0 1 50.5,61.5 V67.5 A4,4 0 0 1 46.5,71.5 H40.5 A4,4 0 0 1 36.5,67.5 V61.5 A4,4 0 0 1 40.5,57.5 Z
+            M61.5,57.5 H67.5 A4,4 0 0 1 71.5,61.5 V67.5 A4,4 0 0 1 67.5,71.5 H61.5 A4,4 0 0 1 57.5,67.5 V61.5 A4,4 0 0 1 61.5,57.5 Z" />
+</vector>

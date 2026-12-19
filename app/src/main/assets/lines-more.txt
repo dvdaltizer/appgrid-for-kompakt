@@ -1,0 +1,380 @@
+# App Grid's own additions to the line icons, Dec 2026: drawings for about 440 popular apps that Ink Icons' library
+# (lines.txt) had none for. Most top apps are restaurants, banks, airlines, shops and streaming services: they get the
+# drawing for what they are, by their exact package (from Google Play's US charts on AppBrain, and well-known apps
+# people use on a calm phone). Brands whose mark is simple enough to read in lines get a logo of their own.
+# Drawn by David Altizer (Slow Pixels), in the same style and format as lines.txt. Fold into Ink Icons' library
+# (Kompakt Tiles, scripts/) when it's next rebuilt.
+#
+#   icon <id> | <name> | <group> | <packages> | <words in app names>   a new drawing, then its lines as in lines.txt
+#   also <id> | <packages>                                             more apps for a drawing in lines.txt
+
+icon calculator | Calculator | Everyday | com.google.android.calculator org.fossify.calculator com.simplemobiletools.calculator | calculator calc
+s M32,24H49A3,3 0 0 1 52,27V54A3,3 0 0 1 49,57H32A3,3 0 0 1 29,54V27A3,3 0 0 1 32,24Z
+s M34,29H47V35.5H34Z
+f M37,41.5A1.8,1.8 0 1 1 33.4,41.5A1.8,1.8 0 1 1 37,41.5Z
+f M42.3,41.5A1.8,1.8 0 1 1 38.7,41.5A1.8,1.8 0 1 1 42.3,41.5Z
+f M47.6,41.5A1.8,1.8 0 1 1 44,41.5A1.8,1.8 0 1 1 47.6,41.5Z
+f M37,46.8A1.8,1.8 0 1 1 33.4,46.8A1.8,1.8 0 1 1 37,46.8Z
+f M42.3,46.8A1.8,1.8 0 1 1 38.7,46.8A1.8,1.8 0 1 1 42.3,46.8Z
+f M47.6,46.8A1.8,1.8 0 1 1 44,46.8A1.8,1.8 0 1 1 47.6,46.8Z
+f M37,52.1A1.8,1.8 0 1 1 33.4,52.1A1.8,1.8 0 1 1 37,52.1Z
+f M42.3,52.1A1.8,1.8 0 1 1 38.7,52.1A1.8,1.8 0 1 1 42.3,52.1Z
+f M47.6,52.1A1.8,1.8 0 1 1 44,52.1A1.8,1.8 0 1 1 47.6,52.1Z
+
+icon camera | Camera | Listen & watch | com.mcu.reolink com.immediasemi.android.blink com.hualai com.google.android.GoogleCamera net.sourceforge.opencamera org.fossify.camera com.simplemobiletools.camera | camera cam
+s M27,32H33L36,28H45L48,32H54A3,3 0 0 1 57,35V51A3,3 0 0 1 54,54H27A3,3 0 0 1 24,51V35A3,3 0 0 1 27,32Z
+s M47.5,43A7,7 0 1 1 33.5,43A7,7 0 1 1 47.5,43Z
+
+icon notes | Notes | Work & tools | org.fossify.notes com.simplemobiletools.notes.pro com.standardnotes com.evernote | notes notepad memo
+s M31,27.5H50A3,3 0 0 1 53,30.5V54A3,3 0 0 1 50,57H31A3,3 0 0 1 28,54V30.5A3,3 0 0 1 31,27.5Z
+s M34,24V31M40.5,24V31M47,24V31
+s M33.5,39H47.5M33.5,45H47.5M33.5,51H42
+
+icon contacts | Contacts | Talk | com.google.android.contacts org.fossify.contacts com.simplemobiletools.contacts.pro | contacts address
+s M29,24H48A3,3 0 0 1 51,27V54A3,3 0 0 1 48,57H29A3,3 0 0 1 26,54V27A3,3 0 0 1 29,24Z
+s M51,31H55M51,38H55M51,45H55
+s M43,36.5A4.5,4.5 0 1 1 34,36.5A4.5,4.5 0 1 1 43,36.5Z
+s M31,51C31,46.5 34.5,44 38.5,44C42.5,44 46,46.5 46,51
+
+icon alarm | Alarm | Everyday | droom.sleepIfUCan org.fossify.clock com.simplemobiletools.clock | alarm wake
+s M53,42.5A12.5,12.5 0 1 1 28,42.5A12.5,12.5 0 1 1 53,42.5Z
+s M40.5,36V42.5L45,45.5
+s M25.5,32.5A6.5,6.5 0 0 1 32,25.5M49,25.5A6.5,6.5 0 0 1 55.5,32.5
+s M31.5,52.5L28.5,56.5M49.5,52.5L52.5,56.5
+
+icon weather | Weather | Nature & weather | com.weather.Weather com.accuweather.android com.wunderground.android.weather org.breezyweather com.acmeaom.android.myradar | weather forecast radar
+s M43.6,34.4A7,7 0 1 1 30.4,38.2
+s M36.5,24V27M24.5,31.5L27,33M48.5,31.5L46,33M28,25.5L30,27.8M45,25.5L43,27.8
+s M31.5,56H49.5A7,7 0 0 0 50,42A9.5,9.5 0 0 0 31.7,39.8A8.2,8.2 0 0 0 31.5,56Z
+
+icon watch | Watch | Everyday | com.google.android.apps.wear.companion com.samsung.android.app.watchmanager com.huami.watch.hmwatchmanager | watch wearable smartwatch
+s M33.5,30H47.5A4,4 0 0 1 51.5,34V47A4,4 0 0 1 47.5,51H33.5A4,4 0 0 1 29.5,47V34A4,4 0 0 1 33.5,30Z
+s M35,30L36,24H45L46,30M35,51L36,57H45L46,51
+s M51.5,38V43
+s M40.5,35.5V40.5L44,42.5
+
+icon taco | Taco | Home & life | com.tacobell.ordering com.chipotle.ordering | taco burrito mexican
+s M25.5,28.5L55.5,52A17,17 0 0 1 25.5,28.5Z
+s M25.5,28.5C29.5,27.5 31,31.5 33.5,31.5C36,31.5 36.5,35.5 40,36C42.5,36.4 43.5,39.5 46.5,40.5C49,41.3 49.5,44.5 52,45.5C54,46.3 55,48.5 55.5,52
+s M30,38A12.5,12.5 0 0 0 39.5,50
+
+icon drumstick | Chicken | Home & life | com.chickfila.cfaflagship com.kfc.us.mobile com.emn8.mobilem8.nativeapp.popeyes com.mobilaurus.wingstopandroid com.tts.gueststar com.buffalowildwings.blazinrewards com.raisingcanes.ordering com.snapfinger.mobile.zaxbys com.mobile.daveshotchicken | chicken wings
+s M38.5,44.5C42,47 49.5,46.5 54,42C58.5,37.5 58,29.5 53,25.5C48,21.5 40.5,22.5 37,27.5C33.5,32.5 34,38.5 36.5,42
+s M36.5,42L31.5,47M38.5,44.5L33.5,49.5
+s M31.5,47A2.9,2.9 0 1 0 28.5,51.3A2.9,2.9 0 1 0 32.7,54.5A2.9,2.9 0 1 0 33.5,49.5
+
+icon sandwich | Sandwich | Home & life | com.subway.mobile.subwayapp03 com.arbys.android.arbysapp com.seattleapplab.jerseymikes com.panera.bread com.jimmyjohns com.ak.app.firehouse.activity | sandwich subs deli
+s M29.5,29.5H51.5A5,5 0 0 1 51.5,39.5H29.5A5,5 0 0 1 29.5,29.5Z
+s M24.5,44.5C27.5,42 30.5,47 33.5,44.5C36.5,42 39.5,47 42.5,44.5C45.5,42 48.5,47 51.5,44.5C53.5,43 55,43.5 56.5,44.5
+s M29.5,49H51.5A4,4 0 0 1 51.5,57H29.5A4,4 0 0 1 29.5,49Z
+
+icon icecream | Ice cream | Home & life | com.olo.dairyqueen.production | ice cream frozen gelato
+s M31.5,39.5A9,9 0 1 1 49.5,39.5Z
+s M32.5,39.5L40.5,57L48.5,39.5
+s M35.5,46H45.5
+
+icon donut | Donut | Home & life | com.dunkinbrands.otgo com.krispykreme.HotLights | donut doughnut
+s M56,40.5A15.5,15.5 0 1 1 25,40.5A15.5,15.5 0 1 1 56,40.5Z
+s M46,40.5A5.5,5.5 0 1 1 35,40.5A5.5,5.5 0 1 1 46,40.5Z
+s M44.72,30.18L46.78,32.63M50.51,42.60L50.79,45.79M40.92,51.58L38.30,49.74M30.87,44.68L29.27,41.91M32.96,32.26L36.11,31.70
+
+icon scooter | Scooter | Travel | com.limebike com.pgt.veoride | scooter
+s M30.5,53.5H47.5
+s M30,53.5A3.5,3.5 0 1 1 23,53.5A3.5,3.5 0 1 1 30,53.5Z
+s M58,53.5A3.5,3.5 0 1 1 51,53.5A3.5,3.5 0 1 1 58,53.5Z
+s M54.5,50L48,25.5M43.5,25.5H52
+
+icon l_edge | Microsoft Edge | App logos | com.microsoft.emmx | edge
+s M55.5,46.5C53,52.5 47,56.5 40.5,56.5C31.5,56.5 24.5,49.5 24.5,40.5C24.5,31.5 31.5,24.5 40.5,24.5C49.5,24.5 56.5,30.5 56.5,38C56.5,42.5 53,45 48.5,45H36
+s M36,45C36,39 39.5,35.5 44,35.5
+
+icon l_acorns | Acorns | App logos | com.acorns.android | acorns
+s M27.5,37C27.5,31 33.5,27.5 40.5,27.5C47.5,27.5 53.5,31 53.5,37Z
+s M40.5,27.5V24
+s M30.5,37V40.5C30.5,48 35,54 40.5,56.5C46,54 50.5,48 50.5,40.5V37
+
+icon l_phantom | Phantom | App logos | app.phantom | phantom
+s M26.5,53V40C26.5,31.5 33,25 40.5,25C48,25 54.5,31.5 54.5,40V53L49.8,49.5L45.2,53L40.5,49.5L35.8,53L31.2,49.5Z
+f M38,39A2.2,2.2 0 1 1 33.6,39A2.2,2.2 0 1 1 38,39Z
+f M47.4,39A2.2,2.2 0 1 1 43,39A2.2,2.2 0 1 1 47.4,39Z
+
+icon l_wise | Wise | App logos | com.transferwise.android | wise
+s M26.5,31.5H55L37,56L42.5,40.5H31Z
+
+icon l_adidas | adidas | App logos | com.adidas.app | adidas
+s M23.5,54H32L36,44.5H27.5Z
+s M33,54H41.5L48,38.5H39.5Z
+s M42.5,54H51L60,32.5H51.5Z
+
+icon l_disney | Disney | App logos | com.disney.wdw.android com.disney.wdpro.dlr | disney
+s M50.5,44.5A10,10 0 1 1 30.5,44.5A10,10 0 1 1 50.5,44.5Z
+s M35.1,33.3A5.8,5.8 0 1 1 23.5,33.3A5.8,5.8 0 1 1 35.1,33.3Z
+s M57.5,33.3A5.8,5.8 0 1 1 45.9,33.3A5.8,5.8 0 1 1 57.5,33.3Z
+
+icon l_xbox | Xbox | App logos | com.microsoft.xboxone.smartglass | xbox
+s M56,40.5A15.5,15.5 0 1 1 25,40.5A15.5,15.5 0 1 1 56,40.5Z
+s M30.5,29C37,32 46,44 51,52.5M50.5,29C44,32 35,44 30,52.5
+
+icon l_bumble | Bumble | App logos | com.bumble.app | bumble
+s M24.5,40.5L32.5,26.5H48.5L56.5,40.5L48.5,54.5H32.5Z
+s M35.5,34.5H45.5M31.5,40.5H49.5M35.5,46.5H45.5
+
+icon l_headspace | Headspace | App logos | com.headspace.android | headspace
+f M53.5,40.5A13,13 0 1 1 27.5,40.5A13,13 0 1 1 53.5,40.5Z
+
+icon l_flipboard | Flipboard | App logos | flipboard.app | flipboard
+s M27,27H54V36H45V45H36V54H27Z
+
+icon l_coinbase | Coinbase | App logos | com.coinbase.android | coinbase
+s M56,40.5A15.5,15.5 0 1 1 25,40.5A15.5,15.5 0 1 1 56,40.5Z
+s M45.5,36A7.5,7.5 0 1 0 45.5,45
+
+icon l_ytstudio | YouTube Studio | App logos | com.google.android.apps.youtube.creator |
+s M38,25.4Q40.5,24 43,25.4L52.4,30.8Q54.9,32.2 54.9,35.1V45.9Q54.9,48.8 52.4,50.2L43,55.6Q40.5,57 38,55.6L28.6,50.2Q26.1,48.8 26.1,45.9V35.1Q26.1,32.2 28.6,30.8Z
+s M37.5,34.5V46.5L47.5,40.5Z
+
+icon l_grokbot | Grok Bot | App logos | ai.x.grok.bot |
+s M56,40.5A15.5,15.5 0 1 1 25,40.5A15.5,15.5 0 1 1 56,40.5Z
+S 3.4 round round M39.05,33.89L42.57,37.81M45.56,31.26L49.08,35.17
+
+icon l_bh | B&H | App logos | com.bhphoto |
+s M25,48V33H27A3.5,3.5 0 0 1 27,40H25M27,40H27.5A4,4 0 0 1 27.5,48H25
+s M44.5,48L37,39.5C35.8,38.1 36,35.3 37.8,34C39.5,32.8 41.8,33.6 42,35.6C42.2,37.6 40.4,38.8 38.8,39.9C36.6,41.4 35.3,43.1 35.7,45.1C36.1,47.5 38.5,48.6 40.6,47.8C42.6,47.1 44,45 44.9,42.6
+s M48,33V48M55.5,33V48M48,40.5H55.5
+
+# Starlink
+also antenna | com.starlink.mobile
+# Cronometer, Cal AI, Fitia
+also apple | com.cronometer.android.gold com.viraldevelopment.calai com.nutrition.technologies.Fitia
+# Perpay, Whatnot, Temu, Kohl's, Victoria's Secret, JCPenney, Shop Samsung, Too Good To Go, 7NOW, Gopuff, Allegro
+also bag | com.perpay.mobile com.whatnot_mobile com.einnovation.temu com.kohls.mcommerce.opal com.victoriassecret.vsaa com.jcp com.samsung.ecomm com.app.tgtg com.seven.eleven.phoenix com.main.gopuff pl.allegro
+# SoFi, Varo
+also bank | com.sofi.mobile com.varomoney.bank
+# Yuka
+also barcode | io.yuka.android
+# DICK'S Sporting Goods, Academy Sports
+also basketball | dsgui.android com.academy.android
+# Marriott Bonvoy, Hilton Honors, Hotels.com, IHG One Rewards, trivago, Motel 6, Agoda, World of Hyatt
+also bed | com.marriott.mrt com.hilton.android.hhonors com.hcom.android com.ihg.apps.android com.trivago com.my6.android com.agoda.mobile.consumer com.Hyatt.hyt
+# Insight Timer, Ring
+also bell | com.spotlightsix.zentimerlite2 com.ringapp
+# Peloton
+also bike | com.onepeloton.callisto
+# rednote, WEBTOON, ReadEra
+also book | com.xingin.xhs com.naver.linewebtoon org.readera
+# Bigo Live
+also broadcast | sg.bigo.live
+# Wendy's, Burger King, SONIC, Culver's, Jack in the Box, Whataburger, Hardee's, Carl's Jr.
+also burger | com.wendys.nutritiontool com.emn8.mobilem8.nativeapp.bk com.sonic.sonicdrivein com.culvers.mobile com.jackintheboxinc.JackMobileApp wb.mobile.cx.client.droid com.hardees.ordering com.carlsjr.ordering
+# Greyhound, FlixBus, Transit, Moovit
+also bus | com.greyhound.mobile.consumer de.flixbus.app com.thetransitapp.droid com.tranzmate
+# Bath & Body Works
+also candle | com.bathandbody.bbw
+# Turo, Grab, Enterprise, Hertz, SIXT, Bolt
+also car | com.relayrides.android.relayrides com.grabtaxi.passenger com.ehi.enterprise.android com.hertz.android.digital com.sixt.reservation ee.mtakso.client
+# Chime, Propel, ebtEDGE, MySynchrony, Current, Credit One, Affirm, Afterpay, Sezzle
+also card | com.onedebit.chime com.propel.ebenefits com.fis.ebt.nch com.syf.mysynchrony com.current.app com.creditonebank.mobile com.affirm.central com.afterpaymobile.us com.sezzle.sezzlemobile
+# Costco, Sam's Club, ALDI, BJ's, Kroger, Shipt, Flashfood, Lidl Plus
+also cart | com.costco.app.android com.rfi.sams.android de.apptiv.business.android.aldi_us com.brandingbrand.reactnative.and.bjs com.kroger.mobile com.shipt.groceries com.flashfoodapp.android com.lidl.eci.lidlplus
+# Text Free, Text Me, textPlus, Threema, Session, Wire, Fossify Messages, TextNow
+also chat | com.pinger.textfree com.textmeinc.textme com.gogii.textplus ch.threema.app network.loki.messenger com.wire org.fossify.messages com.enflick.android.TextNow
+# GroupMe, BetterHelp
+also chats | com.groupme.android com.betterhelp
+# Google One, MEGA, Proton Drive
+also cloud | com.google.android.apps.subscriptions.red mega.privacy.android.app me.proton.android.drive
+# 7 Brew, Dutch Bros, Scooter's Coffee
+also coffee | com.sevenbrew.loyalty.app com.dutchbros.loyalty com.trubeacon.scooters_mobile_android
+# onX Hunt
+also compass | onxmaps.hunt
+# Find Hub
+also crosshair | com.google.android.apps.adm
+# Brigit, Dave, MoneyLion, Cleo, Klover, FloatMe, EarnIn, DailyPay, Possible, Upstart
+also dollar | com.hellobrigit.Brigit com.dave com.moneylion com.meetcleo.cleo com.klovercredit.android_app io.floatme.floatmeapp com.activehours com.DailyPay.DailyPay com.possible_mobile com.upstart.mobile
+# Finch
+also dove | com.finch.finch
+# Downloader
+also download | com.esaba.downloader
+# Dexcom G7, Clue, Period Calendar, Flo
+also droplet | com.dexcom.g7 com.clue.android com.popularapp.periodcalendar org.iggymedia.periodtracker
+# CLEAR
+also fingerprint | com.clearme.clearapp
+# Bass Pro Shops
+also fish | com.basspro.bassprocommerce
+# Planet Fitness, Fitbod, Crunch Fitness, iFIT, Hevy
+also fitness | com.planetfitness com.fitbod.fitbod com.ideawork.icrunch com.ifit.atlasapp com.hevy
+# Burner, Pit Boss, Tinder
+also flame | com.adhoclabs.burner com.pitbossgrills.app com.tinder
+# File Manager, Fossify File Manager
+also folder | com.alphainventor.filemanager org.fossify.filemanager
+# Toast, Panda Express, OpenTable, Denny's, Cracker Barrel, Texas Roadhouse, Cheesecake Factory, Applebee's, IHOP, Golden Corral, Olive Garden, Resy, Wolt, Deliveroo, Glovo
+also food | com.toasttab.consumer com.pandaexpress.app com.opentable com.dennys.mobile com.crackerbarrel.app com.relevantmobile.texasroadhouse com.cheesecakefactory.app com.olo.applebees com.olo.ihop com.goldencorralapp.app com.darden.mobile.olivegarden com.resy.android.prod com.wolt.android com.deliveroo.orderapp com.glovo
+# WeWard, StepsApp, Sweatcoin
+also footsteps | com.weward com.stepsappgmbh.stepsapp in.sweatco.app
+# Circle K, Love's, Upside, Pilot, Speedway
+also fuel | com.circlek.gmap.na com.loves.finder com.upside.consumer.android com.pilottravelcenters.mypilot com.speedway.mobile
+# PlayStation, Epic Games, Steam
+also gamepad | com.scee.psxandroid com.epicgames.ega com.valvesoftware.android.steam.community
+# UC Browser, Google Earth
+also globe | com.UCMobile.intl com.google.earth
+# Kalshi, Credit Karma, Kikoff, Polymarket, Experian
+also graph | com.kalshi.mobile com.creditkarma.mobile com.kikoff com.polymarket.android com.experian.android
+# Google Voice, Eyecon, CallApp, Talkatone, Fossify Phone
+also handset | com.google.android.apps.googlevoice com.eyecon.global com.callapp.contacts com.talkatone.android org.fossify.phone
+# JBL Headphones, Audiomack, Shokz, Skullcandy, Qobuz
+also headphones | jbl.stc.com com.audiomack cn.com.aftershokz.app app.skullcandy com.qobuz.music
+# Grindr, MeetMe, HER, Hinge, Hily, Feeld
+also heart | com.grindrapp.android com.myyearbook.m com.weareher.her co.hinge.app com.hily.app co.feeld
+# Vrbo, Neighbors by Ring, SmartThings
+also home | com.vrbo.android com.ring.neighborhoods com.samsung.android.oneconnect
+# ID.me Authenticator
+also idcard | me.id.auth
+# Govee Home
+also idea | com.govee.home
+# Okta Verify
+also key | com.okta.android.auth
+# Amazon Business
+also l_amazon | com.amazon.mShop.android.business.shopping
+# Dasher
+also l_doordash | com.doordash.driverapp
+# Forum, Facebook Creator Studio
+also l_facebook | com.facebook.ember com.facebook.pronest
+# Instacart Shopper
+also l_instacart | com.instacart.shopper
+# Instants
+also l_instagram | com.instagram.moonshot
+# Messenger Kids
+also l_messenger | com.facebook.talk
+# Muse from Meta
+also l_metaai | com.facebook.aura
+# Pandora (TV)
+also l_pandora | com.pandora.android.atv
+# Prime Video (TV)
+also l_primevideo | com.amazon.amazonvideo.livingroom
+# Spotify (TV)
+also l_spotify | com.spotify.tv.android
+# TikTok Lite
+also l_tiktok | com.tiktok.lite.go
+# Link to Windows, Tailscale
+also link | com.microsoft.appmanager com.tailscale.ipn
+# Hims, Walgreens
+also medicine | com.himshers.hims com.usablenet.mobile.walgreen
+# BandLab, Simply Sing, Simple Voice Recorder, StarMaker, Wispr Flow, Musixmatch, Fossify Voice Recorder
+also microphone | com.bandlab.bandlab com.hellosimply.simplysingdroid com.simplemobiletools.voicerecorder com.starmakerinteractive.starmaker com.wispr.flowapp com.musixmatch.android.lyrify org.fossify.voicerecorder
+# BetterSleep
+also moon | ipnossoft.rma.free
+# Weverse, Suno, Lark Player, TREBEL
+also musicnotes | co.benx.weverse com.suno.android com.dywx.larkplayer com.mmm.trebelmusic
+# NewsBreak, SmartNews, FOX News, NBC News, CNN, ABC News, Ground News, Daily Wire, WIRED, The Atlantic, Washington Post, Newsmax, The Wall Street Journal, AP News, The Guardian, Feedly
+also news | com.particlenews.newsbreak jp.gocro.smartnews.android com.foxnews.android com.zumobi.msnbc com.cnn.mobile.android.phone com.abc.abcnews com.checkitt com.dailywire.thedailywire com.condenast.wired com.theatlantic.newsstand com.washingtonpost.android com.fli.android.newsmaxapp wsj.reader_sp mnn.Android com.guardian com.devhd.feedly
+# Samsung Music, Musicolet
+also note | com.sec.android.app.music in.krosbits.musicolet
+# Kiwix
+also openbook | org.kiwix.kiwixmobile
+# Alibaba.com, DHgate, InPost
+also package | com.alibaba.intl.android.apps.poseidon com.dhgate.buyermob pl.inpost.inmobile
+# Trusted Traveler, Mobile Passport Control
+also passport | gov.dhs.cbp.pspd.ttmobile gov.dhs.cbp.pspd.mpc
+# Chewy, PetSmart, Rover
+also paw | com.chewy.android com.petsmart.consumermobile com.rover.android
+# BAND, Yubo, IMVU, Meetup, ZEPETO
+also people | com.nhn.android.band co.yellw.yellowapp com.imvu.mobilecordova com.meetup me.zepeto.main
+# Rakuten, Groupon, Krazy Coupon Lady
+also percent | com.ebates com.groupon com.thekrazycouponlady.kcl
+# Locket
+also photos | com.locket.Locket
+# Perfect Piano
+also piano | com.gamestar.perfectpiano
+# Rocket Money
+also piggy | com.truebill
+# Life360
+also pin | com.life360.android.safetymapd
+# Little Caesars, Slice, Papa John's
+also pizza | com.littlecaesars com.slicelife.storefront com.papajohns.android
+# Frontier Airlines, Trip.com, Capital One Travel, JetBlue, Alaska Airlines, Hopper, Volaris, CheapOair, Skyscanner, Allegiant, Breeze Airways, Lufthansa
+also plane | com.flyfrontier.android ctrip.english com.capitalone.travel.app com.jetblue.JetBlueAndroid com.alaskaairlines.android com.hopper.mountainview.play com.volaris.app com.fp.cheapoair net.skyscanner.android.main com.lixar.allegiant com.flybreeze.booking com.lufthansa.android.lufthansa
+# Pocket FM
+also podcast | com.radio.pocketfm
+# Fandango
+also popcorn | com.fandango
+# Tasty, ReciMe, MyRecipes, Delish, CHEF iQ, NYT Cooking
+also pot | com.buzzfeed.tasty com.recime.app com.people.myrecipes com.hearst.delish com.chefman.chefiq.prod com.nytimes.cooking
+# HP, Canon PRINT, Bambu Handy
+also printer | com.hp.printercontrol jp.co.canon.bsd.ad.pixmaprint bbl.intl.bambulab.com
+# OMRON connect, Samsung Health
+also pulse | com.omronhealthcare.omronconnect com.sec.android.app.shealth
+# SiriusXM, Simple Radio, Scanner Radio, Police Scanner, NPR
+also radio | com.sirius com.streema.simpleradio com.scannerradio police.scanner.radio.broadcastify.citizen org.npr.android.news
+# Fetch
+also receipt | com.fetchrewards.fetchrewards.hop
+# RENPHO Health, WW, Withings
+also scale | com.renpho.health com.weightwatchers.mobile com.withings.wiscale2
+# AnkiDroid
+also school | com.ichi2.anki
+# CapCut, Cricut Design Space
+also scissors | com.lemon.lvoverseas com.cricut.designspace
+# Bing
+also search | com.microsoft.bing
+# Remitly, Taptap Send, Western Union, MoneyGram, Xoom
+also send | com.remitly.androidapp com.taptapsend com.westernunion.android.mtapp com.gpshopper.moneygram com.xoom.android.app
+# Good Lock
+also settings | com.samsung.android.goodlock
+# Cloaked, Poper Blocker, Guardio, AVG AntiVirus
+also shield | app.android.cloaked com.poperblocker.android io.guard.luna com.antivirus
+# Royal Caribbean, Carnival HUB, Norwegian Cruise Line, MSC for Me, Princess Cruises
+also ship | com.rccl.royalcaribbean com.carnival.android com.nclh.ncl_mobile com.msccruises.mscforme com.carnival.gxi.princesscruises
+# Vinted, Old Navy, lululemon, Poshmark, Gap, Quince, Hollister, Depop, SHEIN
+also shirt | fr.vinted com.gap.mobile.oldnavy com.lululemon.shopapp com.poshmark.app com.gap.mobile.gap com.lastbrand.quince com.abercrombie.hollister com.depop com.zzkko
+# Visible, Boost Mobile, myMetro, My Straight Talk, My Tracfone, Airalo, Saily, T-Mobile
+also sim | com.visiblemobile.flagship com.dish.wireless.boostone com.nuance.nmc.sihome.metropcs com.tracfone.straighttalk.myaccount com.tracfone.tracfone.myaccount com.mobillium.airalo com.saily.android com.tmobile.pr.mytmobile
+# FotMob, OneFootball
+also soccer | com.mobilefootie.wc2010 de.motain.iliga
+# Wayfair, IKEA
+also sofa | com.wayfair.wayfair com.ingka.ikea.app
+# Microsoft 365 Copilot, DeepSeek
+also sparkle | com.microsoft.office.officehubrow com.deepseek.chat
+# JBL One, JBL PartyBox, soundcore
+also speaker | com.jbl.oneapp com.jbl.partybox com.oceanwing.soundcore
+# Macy's
+also star | com.macys.android
+# healow, MyHumana
+also stethoscope | com.ecw.healow com.humana.myhumana
+# 7-Eleven, Wawa, Casey's
+also store | com.sei.android com.wawa.android.appv2 com.Caseys.finder
+# Smart Switch, DAVx5 for Mudita
+also sync | com.sec.android.easyMover at.bitfire.davdroid.mudita
+# Capital One Shopping, Dollar General, OfferUp, Five Below, Mercari, Family Dollar, Priceline, Best Buy
+also tag | com.wikibuy.prod.main com.dollargeneral.android com.offerup com.hollar.android com.mercariapp.mercari com.familydollar com.priceline.android.negotiator com.bestbuy.android
+# Shizuku
+also terminal | moe.shizuku.privileged.api
+# MEATER
+also thermometer | com.apptionlabs.meater_app
+# Viator, Six Flags, GetYourGuide, Busch Gardens, Klook, SeatGeek
+also ticket | com.viator.mobile.android com.sixflags.android com.getyourguide.android com.buschgardens.mobile com.klook com.seatgeek.android
+# MTA
+also train | info.mta.mymta
+# NFL, theScore
+also trophy | com.gotv.nflgamecenter.us.lite com.fivemobile.thescore
+# Trucker Path
+also truck | com.sixdays.truckerpath
+# Amazon Fire TV, Tubi, Peacock, HBO Max, Pluto TV, YouTube TV, Roku, Apple TV, STARZ, Hulu, DIRECTV, MGM+, discovery+, ViX
+also tv | com.amazon.storm.lightning.client.aosp com.tubitv com.peacocktv.peacockandroid com.wbd.stream tv.pluto.android com.google.android.apps.youtube.unplugged com.roku.web.trc com.apple.atve.androidtv.appletv com.bydeluxe.d3.android.program.starz com.hulu.plus com.att.tv com.epix.epix.now com.discovery.discoveryplus.mobile com.univision.prendetv
+# Progressive, State Farm, GEICO
+also umbrella | com.phonevalley.progressive com.statefarm.pocketagent com.geico.mobile
+# Medal
+also video | tv.medal.recorder
+# imo
+also videocall | com.imo.android.imous
+# edjing Mix, TouchTunes, Bandcamp
+also vinyl | com.edjing.edjingdjturntable com.touchtunes.android com.bandcamp.android
+# ElevenLabs
+also volume | io.elevenlabs.coreapp
+# Citizen
+also warning | sp0n.citizen
+# SeaWorld
+also waves | com.seaworld.mobile
+# Xfinity
+also wifi | com.xfinity.digitalhome
+# Windy
+also wind | com.windyty.android
+# The Home Depot, Harbor Freight, Lowe's
+also wrench | com.thehomedepot com.harborfreight.app com.lowes.android

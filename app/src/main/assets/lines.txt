@@ -1,0 +1,1574 @@
+# App Grid's line icons: Ink Icons' library (Kompakt Tiles, assets/icons.txt, built by its scripts/build_icons.sh),
+# without the Mudita group (Mudita's own app icons: Mudita's apps show their own icons on the grid anyway).
+# Every icon is drawn on Mudita's 81 x 81 icon grid, inside Mudita's tile outline (LineIcons adds the outline), with
+# lines 2.5 wide, as in Mudita's own app icons. Drawn by David Altizer (Slow Pixels). Copy changes from Ink Icons;
+# don't edit icons here by hand.
+#
+#   icon <id> | <name> | <group> | <packages it's offered first for> | <words in app names it's offered for>
+#   s <path>                      a line: 2.5 wide, round ends and corners
+#   S <width> <cap> <join> <path> a line as Mudita drew it
+#   f <path> / e <path>           a black shape (e: even-odd)
+
+icon mail | Mail | Talk | com.google.android.gm com.microsoft.office.outlook ch.protonmail.android com.fsck.k9 eu.faircode.email net.thunderbird.android com.yahoo.mobile.client.android.mail me.proton.android.mail com.tutanota | mail email inbox
+s M27,29H54A3,3 0 0 1 57,32V49A3,3 0 0 1 54,52H27A3,3 0 0 1 24,49V32A3,3 0 0 1 27,29Z
+s M25,31L40.5,42.5L56,31
+
+icon chat | Chat | Talk | com.whatsapp org.thoughtcrime.securesms org.telegram.messenger com.facebook.orca com.google.android.apps.messaging com.openbubbles.messaging com.discord com.Slack com.viber.voip jp.naver.line.android com.kakao.talk im.vector.app chat.simplex.app | chat messag whatsapp signal telegram
+s M27,26H54A3,3 0 0 1 57,29V45A3,3 0 0 1 54,48H37L29,55V48H27A3,3 0 0 1 24,45V29A3,3 0 0 1 27,26Z
+
+icon chats | Two bubbles | Talk | com.beeper.android com.google.android.apps.dynamite com.microsoft.teams | beeper teams
+s M24,29A3,3 0 0 1 27,26H45A3,3 0 0 1 48,29V40A3,3 0 0 1 45,43H33L27.5,48V43H27A3,3 0 0 1 24,40Z
+s M52,33H54A3,3 0 0 1 57,36V47A3,3 0 0 1 54,50H53.5V55L48.5,50H39A3,3 0 0 1 36,47V46.5
+
+icon videocall | Video call | Talk | us.zoom.videomeetings com.google.android.apps.tachyon com.skype.raider org.jitsi.meet com.google.android.apps.meetings | zoom meet video call
+s M27,31H44A3,3 0 0 1 47,34V47A3,3 0 0 1 44,50H27A3,3 0 0 1 24,47V34A3,3 0 0 1 27,31Z
+s M47,38L57,32.5V48.5L47,43
+
+icon people | People | Talk | com.facebook.katana com.nextdoor org.joinmastodon.android com.instagram.android com.reddit.frontpage | people group friends social community
+s M38.5,32A5,5 0 1 1 28.5,32A5,5 0 1 1 38.5,32Z
+s M24.5,54V50.5A9,9 0 0 1 42.5,50.5V54
+s M53,33.5A4.5,4.5 0 1 1 44,33.5A4.5,4.5 0 1 1 53,33.5Z
+s M46,43A8,8 0 0 1 56.5,50.5V54
+
+icon sparkle | Sparkle | Talk | com.openai.chatgpt com.anthropic.claude com.google.android.apps.bard ai.perplexity.app.android com.microsoft.copilot ai.x.grok app.kompakt.grok | chatgpt claude gemini assistant ai copilot grok perplexity
+s M40.5,24C41.5,33 48,39.5 57,40.5C48,41.5 41.5,48 40.5,57C39.5,48 33,41.5 24,40.5C33,39.5 39.5,33 40.5,24Z
+
+icon globe | Globe | Everyday | org.mozilla.firefox com.android.chrome com.brave.browser com.duckduckgo.mobile.android org.mozilla.focus com.opera.browser org.chromium.webview_shell com.kiwibrowser.browser org.mozilla.fennec_fdroid com.vivaldi.browser com.android.quicksearchbox | browser web internet firefox chrome
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M24,40.5H57
+s M26.5,32H54.5
+s M26.5,49H54.5
+s M40.5,24C35.5,29.5 34,35.5 34,40.5C34,45.5 35.5,51.5 40.5,57C45.5,51.5 47,45.5 47,40.5C47,35.5 45.5,29.5 40.5,24Z
+
+icon search | Search | Everyday | com.google.android.googlequicksearchbox | search find
+s M47,37A10,10 0 1 1 27,37A10,10 0 1 1 47,37Z
+s M44.5,44.5L56,56
+
+icon clock | Clock | Everyday | com.android.deskclock com.google.android.deskclock | clock time
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M40.5,30V40.5L47.5,44.5
+
+icon timer | Timer | Everyday | | timer stopwatch pomodoro focus
+s M54.5,43A14,14 0 1 1 26.5,43A14,14 0 1 1 54.5,43Z
+s M36,24H45
+s M40.5,24V29
+s M40.5,43L46,37.5
+
+icon checklist | Checklist | Everyday | com.todoist com.microsoft.todos com.ticktick.task org.tasks com.google.android.apps.tasks com.anydo | task todo list checklist
+s M25,30L27.5,32.5L31.5,28
+s M36,30.5H56
+s M25,40.5L27.5,43L31.5,38.5
+s M36,40.5H56
+s M25,51L27.5,53.5L31.5,49
+s M36,51H56
+
+icon pencil | Pencil | Everyday | com.google.android.keep com.microsoft.office.onenote md.obsidian com.automattic.simplenote org.joplinapp.mobile | write draw journal diary keep obsidian
+s M45,27L54,36L35,55H26V46Z
+s M41,31L50,40
+
+icon settings | Settings | Everyday | com.android.settings | settings
+s M25,30H43.5M50.5,30H56
+s M50.5,30A3.5,3.5 0 1 1 43.5,30A3.5,3.5 0 1 1 50.5,30Z
+s M25,40.5H30.5M37.5,40.5H56
+s M37.5,40.5A3.5,3.5 0 1 1 30.5,40.5A3.5,3.5 0 1 1 37.5,40.5Z
+s M25,51H41.5M48.5,51H56
+s M48.5,51A3.5,3.5 0 1 1 41.5,51A3.5,3.5 0 1 1 48.5,51Z
+
+icon folder | Folder | Everyday | com.android.documentsui com.google.android.apps.nbu.files com.mixplorer me.zhanghai.android.files com.google.android.apps.docs | files folder drive documents
+s M24,30A3,3 0 0 1 27,27H35L39,31H54A3,3 0 0 1 57,34V51A3,3 0 0 1 54,54H27A3,3 0 0 1 24,51Z
+s M24,36H57
+
+icon cloud | Cloud | Everyday | com.dropbox.android com.microsoft.skydrive com.nextcloud.client at.bitfire.davdroid com.google.android.apps.photos | cloud sync backup
+s M31,52H51A8,8 0 0 0 51.8,36.1A11,11 0 0 0 30.6,33.6A9.3,9.3 0 0 0 31,52Z
+
+icon download | Download | Everyday | | download
+s M40.5,25V46
+s M33,38.5L40.5,46L48,38.5
+s M25,47V53A3,3 0 0 0 28,56H53A3,3 0 0 0 56,53V47
+
+icon sync | Sync | Everyday | at.bitfire.davdroid com.syncthing | sync
+s M53.5,35A14,14 0 0 0 28.5,32.5
+s M27.5,46A14,14 0 0 0 52.5,48.5
+s M54.5,27V35.5H46
+s M26.5,54V45.5H35
+
+icon lock | Lock | Everyday | com.x8bit.bitwarden com.agilebits.onepassword com.lastpass.lpandroid keepass2android.keepass2android com.kunzisoft.keepass.free proton.android.pass | password vault lock keepass
+s M29,39H52A2,2 0 0 1 54,41V54A2,2 0 0 1 52,56H29A2,2 0 0 1 27,54V41A2,2 0 0 1 29,39Z
+s M33,39V32.5A7.5,7.5 0 0 1 48,32.5V39
+s M40.5,45V49.5
+
+icon key | Key | Everyday | com.google.android.apps.authenticator2 com.azure.authenticator com.authy.authy com.beemdevelopment.aegis | authenticator 2fa key otp
+s M39,40.5A7,7 0 1 1 25,40.5A7,7 0 1 1 39,40.5Z
+s M39,40.5H56
+s M56,40.5V46
+s M50.5,40.5V45
+
+icon shield | Shield | Everyday | com.nordvpn.android ch.protonvpn.android com.wireguard.android net.mullvad.mullvadvpn org.torproject.torbrowser | vpn security shield privacy
+s M40.5,24L55,29.5V40C55,48 48.5,54 40.5,57C32.5,54 26,48 26,40V29.5Z
+s M34.5,40.5L39,45L47,36.5
+
+icon bell | Bell | Everyday | | reminder notify alert
+s M30,48V38.5A10.5,10.5 0 0 1 51,38.5V48L54,52H27Z
+s M37,55.5A3.5,3.5 0 0 0 44,55.5
+s M40.5,25V28
+
+icon star | Star | Everyday | | favorite star review
+s M40.50,25.50L44.50,36.50L56.19,36.90L46.97,44.10L50.20,55.35L40.50,48.80L30.80,55.35L34.03,44.10L24.81,36.90L36.50,36.50Z
+
+icon qr | QR code | Everyday | com.caravanfire.calmqr com.google.zxing.client.android com.teacapps.barcodescanner | qr scan barcode
+s M25,25H35V35H25Z
+s M46,25H56V35H46Z
+s M25,46H35V56H25Z
+f M28.5,28.5H31.5V31.5H28.5Z
+f M49.5,28.5H52.5V31.5H49.5Z
+f M28.5,49.5H31.5V52.5H28.5Z
+f M44.5,44.5H49.5V49.5H44.5Z
+f M51.5,44.5H56.5V49.5H51.5Z
+f M44.5,51.5H49.5V56.5H44.5Z
+f M51.5,51.5H56.5V56.5H51.5Z
+
+icon keyboard | Keyboard | Everyday | com.google.android.inputmethod.latin app.kompaktkeys com.touchtype.swiftkey org.futo.inputmethod.latin | keyboard keys typing
+s M27,30H54A3,3 0 0 1 57,33V48A3,3 0 0 1 54,51H27A3,3 0 0 1 24,48V33A3,3 0 0 1 27,30Z
+f M31.4,36A1.4,1.4 0 1 1 28.6,36A1.4,1.4 0 1 1 31.4,36Z
+f M36.9,36A1.4,1.4 0 1 1 34.1,36A1.4,1.4 0 1 1 36.9,36Z
+f M42.4,36A1.4,1.4 0 1 1 39.6,36A1.4,1.4 0 1 1 42.4,36Z
+f M47.9,36A1.4,1.4 0 1 1 45.1,36A1.4,1.4 0 1 1 47.9,36Z
+f M53.4,36A1.4,1.4 0 1 1 50.6,36A1.4,1.4 0 1 1 53.4,36Z
+f M34.1,41.5A1.4,1.4 0 1 1 31.3,41.5A1.4,1.4 0 1 1 34.1,41.5Z
+f M39.6,41.5A1.4,1.4 0 1 1 36.8,41.5A1.4,1.4 0 1 1 39.6,41.5Z
+f M45.1,41.5A1.4,1.4 0 1 1 42.3,41.5A1.4,1.4 0 1 1 45.1,41.5Z
+f M50.6,41.5A1.4,1.4 0 1 1 47.8,41.5A1.4,1.4 0 1 1 50.6,41.5Z
+s M33,46H48
+
+icon sim | SIM card | Everyday | com.android.stk com.uvnv.mintsim com.mudita.esim com.tmobile.tuesdays com.vzw.hss.myverizon com.att.myWireless | sim mobile carrier esim
+s M30,24H46L53,31V54A3,3 0 0 1 50,57H30A3,3 0 0 1 27,54V27A3,3 0 0 1 30,24Z
+s M34,39H47V51H34Z
+s M40.5,39V51
+s M34,45H47
+
+icon flashlight | Flashlight | Everyday | | flashlight torch light
+s M33,24H48V30L45,36V55A2,2 0 0 1 43,57H38A2,2 0 0 1 36,55V36L33,30Z
+s M33,30H48
+s M40.5,42V47
+
+icon sun | Sun | Everyday | | sun light bright day
+s M47,40.5A6.5,6.5 0 1 1 34,40.5A6.5,6.5 0 1 1 47,40.5Z
+s M40.5,24V28M40.5,53V57M24,40.5H28M53,40.5H57M28.8,28.8L31.6,31.6M49.4,49.4L52.2,52.2M28.8,52.2L31.6,49.4M49.4,31.6L52.2,28.8
+
+icon headphones | Headphones | Listen & watch | com.spotify.music com.google.android.apps.youtube.music com.amazon.mp3 deezer.android.app com.aspiro.tidal com.soundcloud.android org.fossify.musicplayer | music spotify listen audio sound
+s M26,47V40.5A14.5,14.5 0 0 1 55,40.5V47
+s M26,45H30A2,2 0 0 1 32,47V54A2,2 0 0 1 30,56H28A2,2 0 0 1 26,54Z
+s M55,45H51A2,2 0 0 0 49,47V54A2,2 0 0 0 51,56H53A2,2 0 0 0 55,54Z
+
+icon podcast | Podcast | Listen & watch | au.com.shiftyjelly.pocketcasts com.google.android.apps.podcasts com.bambuna.podcastaddict de.danoeh.antennapod fm.castbox.audiobook.radio.podcast app.kompakt.podcasts app.clearcast.android | podcast
+f M43.5,40.5A3,3 0 1 1 37.5,40.5A3,3 0 1 1 43.5,40.5Z
+s M33.4,47.6A10,10 0 1 1 47.6,47.6
+s M28.2,52.8A17.4,17.4 0 1 1 52.8,52.8
+
+icon microphone | Microphone | Listen & watch | | voice microphone mic record
+s M36.5,29A4,4 0 0 1 44.5,29V39A4,4 0 0 1 36.5,39Z
+s M31,38A9.5,9.5 0 0 0 50,38
+s M40.5,47.5V55
+s M35.5,55H45.5
+
+icon radio | Radio | Listen & watch | com.android.fmradio tunein.player com.audials radio.garden | radio fm
+s M27,33H54A3,3 0 0 1 57,36V52A3,3 0 0 1 54,55H27A3,3 0 0 1 24,52V36A3,3 0 0 1 27,33Z
+s M30,33L49,25
+s M40,44A6,6 0 1 1 28,44A6,6 0 1 1 40,44Z
+s M45,39.5H52M45,44H52M45,48.5H52
+
+icon video | Video | Listen & watch | com.google.android.youtube com.netflix.mediaclient org.videolan.vlc com.amazon.avod.thirdpartyclient com.disney.disneyplus com.hbo.hbonow app.revanced.android.youtube org.schabi.newpipe com.vimeo.android.videoapp | video youtube movie film watch stream
+s M27,28H54A3,3 0 0 1 57,31V50A3,3 0 0 1 54,53H27A3,3 0 0 1 24,50V31A3,3 0 0 1 27,28Z
+s M37,34.5L46,40.5L37,46.5Z
+
+icon tv | TV | Listen & watch | com.google.android.videos com.plexapp.android com.roku.remote | tv television
+s M27,27H54A3,3 0 0 1 57,30V47A3,3 0 0 1 54,50H27A3,3 0 0 1 24,47V30A3,3 0 0 1 27,27Z
+s M40.5,50V55
+s M33,55H48
+
+icon photos | Photos | Listen & watch | com.android.gallery3d com.google.android.apps.photos org.fossify.gallery com.simplemobiletools.gallery.pro | photo gallery picture image
+s M27,27H54A3,3 0 0 1 57,30V51A3,3 0 0 1 54,54H27A3,3 0 0 1 24,51V30A3,3 0 0 1 27,27Z
+s M24.5,49L34,39.5L42,47.5L47,42.5L56.5,52
+s M51,34.5A3,3 0 1 1 45,34.5A3,3 0 1 1 51,34.5Z
+
+icon gamepad | Game | Listen & watch | | game play puzzle chess sudoku
+s M31,31H50A7,7 0 0 1 57,38V44A7,7 0 0 1 50,51L47,48H34L31,51A7,7 0 0 1 24,44V38A7,7 0 0 1 31,31Z
+s M32,37V45M28,41H36
+f M48.8,38.5A1.8,1.8 0 1 1 45.2,38.5A1.8,1.8 0 1 1 48.8,38.5Z
+f M52.8,42.5A1.8,1.8 0 1 1 49.2,42.5A1.8,1.8 0 1 1 52.8,42.5Z
+
+icon book | Book | Read & learn | com.amazon.kindle com.google.android.apps.books org.koreader.launcher com.kobobooks.android de.ph1b.audiobook com.audible.application com.overdrive.mobile.android.libby com.gitlab.mudlej.MjPdfReader | book read kindle library novel
+s M29,24H55V51H29A3,3 0 0 0 26,54A3,3 0 0 0 29,57H55V51
+s M26,54V27A3,3 0 0 1 29,24
+
+icon bookmark | Bookmark | Read & learn | com.ideashower.readitlater.pro com.instapaper.android | bookmark save later pocket
+s M31,24H50A2,2 0 0 1 52,26V57L40.5,49L29,57V26A2,2 0 0 1 31,24Z
+
+icon news | News | Read & learn | com.google.android.apps.magazines flipboard.app com.nytimes.android bbc.mobile.news.ww com.reddit.frontpage com.twitter.android | news paper magazine headlines
+s M24,27H49V53A3,3 0 0 0 52,56H27A3,3 0 0 1 24,53Z
+s M49,35H57V53A3,3 0 0 1 54,56H52
+s M29,33H44M29,39.5H44M29,46H44
+
+icon school | School | Read & learn | com.duolingo org.khanacademy.android com.google.android.apps.classroom com.quizlet.quizletandroid | learn school course study language
+s M24,35L40.5,28L57,35L40.5,42Z
+s M31,38.5V47C31,50 35,52 40.5,52C46,52 50,50 50,47V38.5
+s M57,35V45
+
+icon translate | Translate | Read & learn | com.google.android.apps.translate com.deepl.mobiletranslator | translate dictionary
+s M24,28H41M32.5,25V28
+s M37.5,28C36,35 31,41 25,44
+s M29,33C31,38 35.5,42 41,44
+s M43,57L49.5,41L56,57M45.5,51H53.5
+
+icon car | Car | Travel | com.ubercab me.lyft.android com.ubercab.driver com.bolt.android com.android.car com.google.android.projection.gearhead | car drive ride taxi uber lyft
+s M24,48V42L28,32A3,3 0 0 1 30.8,30H50.2A3,3 0 0 1 53,32L57,42V48A2,2 0 0 1 55,50H26A2,2 0 0 1 24,48Z
+s M24.5,42H56.5
+s M28,50V54.5A1.5,1.5 0 0 0 29.5,56H32.5A1.5,1.5 0 0 0 34,54.5V50
+s M47,50V54.5A1.5,1.5 0 0 0 48.5,56H51.5A1.5,1.5 0 0 0 53,54.5V50
+f M31.8,46A1.8,1.8 0 1 1 28.2,46A1.8,1.8 0 1 1 31.8,46Z
+f M52.8,46A1.8,1.8 0 1 1 49.2,46A1.8,1.8 0 1 1 52.8,46Z
+
+icon map | Map | Travel | com.google.android.apps.maps com.mudita.maps net.osmand net.osmand.plus app.organicmaps com.here.app.maps com.mapswithme.maps.pro com.waze | map navigation directions
+s M24,29L34,25L47,29L57,25V52L47,56L34,52L24,56Z
+s M34,25V52
+s M47,29V56
+
+icon pin | Place | Travel | com.yelp.android com.tripadvisor.tripadvisor com.airbnb.android com.booking | place location pin hotel
+s M40.5,57C40.5,57 27.5,45.5 27.5,36.5A13,13 0 0 1 53.5,36.5C53.5,45.5 40.5,57 40.5,57Z
+s M45,36.5A4.5,4.5 0 1 1 36,36.5A4.5,4.5 0 1 1 45,36.5Z
+
+icon compass | Compass | Travel | com.mediatek.gnss.nonframeworklbs | compass gps
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M40.5,28.5L45,40.5L40.5,52.5L36,40.5Z
+f M40.5,28.5L45,40.5H36Z
+
+icon bus | Bus | Travel | com.citymapper.app.release com.moovit.android com.transit | bus transit
+s M28,25H53A3,3 0 0 1 56,28V50A2,2 0 0 1 54,52H27A2,2 0 0 1 25,50V28A3,3 0 0 1 28,25Z
+s M25,31H56M25,41H56
+s M30,52V56M51,52V56
+f M32,46.5A1.8,1.8 0 1 1 28.4,46.5A1.8,1.8 0 1 1 32,46.5Z
+f M52.6,46.5A1.8,1.8 0 1 1 49,46.5A1.8,1.8 0 1 1 52.6,46.5Z
+
+icon train | Train | Travel | com.thetrainline de.hafas.android.db com.amtrak.rider | train rail metro subway
+s M30,24H51A4,4 0 0 1 55,28V47A4,4 0 0 1 51,51H30A4,4 0 0 1 26,47V28A4,4 0 0 1 30,24Z
+s M26,38H55
+f M33.8,44.5A1.8,1.8 0 1 1 30.2,44.5A1.8,1.8 0 1 1 33.8,44.5Z
+f M50.8,44.5A1.8,1.8 0 1 1 47.2,44.5A1.8,1.8 0 1 1 50.8,44.5Z
+s M31,51L27,57M50,51L54,57
+
+icon plane | Plane | Travel | com.delta.mobile.android com.aa.android com.united.mobile.android com.flightradar24free com.southwestairlines.mobile com.ryanair.cheapflights com.google.android.apps.travel | flight plane airline travel trip
+s M40.5,24C42.5,24 43.5,26 43.5,28V36L56,43.5V47L43.5,43V51L48,54.5V57L40.5,55L33,57V54.5L37.5,51V43L25,47V43.5L37.5,36V28C37.5,26 38.5,24 40.5,24Z
+
+icon bike | Bike | Travel | com.strava com.lime.android | bike cycle ride scooter
+s M36.5,47A6.5,6.5 0 1 1 23.5,47A6.5,6.5 0 1 1 36.5,47Z
+s M57.5,47A6.5,6.5 0 1 1 44.5,47A6.5,6.5 0 1 1 57.5,47Z
+s M30,47L36,36H47.5L41,47Z
+s M47.5,36L51,47
+s M36,36L34.5,32M31.5,32H37.5
+s M47.5,36L46,31H50
+
+icon fuel | Fuel | Travel | com.gasbuddy.mobile | gas fuel petrol charge
+s M27,56V28A3,3 0 0 1 30,25H42A3,3 0 0 1 45,28V56
+s M25,56H47
+s M30,31H42V38H30Z
+s M45,36H48A2,2 0 0 1 50,38V48A2.5,2.5 0 0 0 55,48V33L51,29
+
+icon bank | Bank | Money & shopping | com.usbank.mobilebanking com.chase.sig.android com.wf.wellsfargomobile com.infonow.bofa com.konylabs.capitalone com.citi.citimobile com.revolut.revolut com.monzo.android de.number26.android com.chime.mobile | bank banking credit union
+s M24.5,34L40.5,25.5L56.5,34Z
+s M29,38V50M36,38V50M45,38V50M52,38V50
+s M25,54H56
+
+icon card | Card | Money & shopping | com.americanexpress.android.acctsvcs.us com.discover.mobile | card credit debit
+s M27,29H54A3,3 0 0 1 57,32V49A3,3 0 0 1 54,52H27A3,3 0 0 1 24,49V32A3,3 0 0 1 27,29Z
+s M24,36H57
+s M29,45.5H36
+
+icon wallet | Wallet | Money & shopping | com.paypal.android.p2pmobile com.venmo com.squareup.cash com.zellepay.zelle com.google.android.apps.walletnfcrel com.coinbase.android | pay wallet money cash venmo paypal
+s M24,30H53A3,3 0 0 1 56,33V51A3,3 0 0 1 53,54H27A3,3 0 0 1 24,51V30A3,3 0 0 1 27,27H48V30
+s M56,36H48A4.5,4.5 0 0 0 48,45H56
+
+icon cart | Cart | Money & shopping | com.amazon.mShop.android.shopping com.walmart.android com.target.ui com.instacart.client com.ebay.mobile com.alibaba.aliexpresshd | shop cart grocery amazon walmart buy
+s M23.5,27H28L32.5,47H52L55.5,33H30
+s M37.5,53A2.5,2.5 0 1 1 32.5,53A2.5,2.5 0 1 1 37.5,53Z
+s M52.5,53A2.5,2.5 0 1 1 47.5,53A2.5,2.5 0 1 1 52.5,53Z
+
+icon bag | Bag | Money & shopping | com.aurora.store org.fdroid.fdroid com.android.vending com.etsy.android | store shop bag apps
+s M28,33H53L51.5,54A2,2 0 0 1 49.5,56H31.5A2,2 0 0 1 29.5,54Z
+s M34,36V31A6.5,6.5 0 0 1 47,31V36
+
+icon receipt | Receipt | Money & shopping | com.intuit.quickbooks com.mint com.ynab.evergreen.app | budget receipt expense bill
+s M28,24H53V57L48.8,54.5L44.6,57L40.5,54.5L36.4,57L32.2,54.5L28,57Z
+s M33,32H48M33,38.5H48M33,45H42
+
+icon chart | Chart | Money & shopping | com.robinhood.android com.etrade.mobilepro.activity com.fidelity.android com.vanguard com.schwab.mobile com.yahoo.mobile.client.android.finance | stock invest chart finance
+s M25,25V56H56
+s M30,48L37,40L43,44L53,31
+s M47.5,31H53V36.5
+
+icon food | Food | Home & life | com.dd.doordash com.ubercab.eats com.grubhub.android com.mcdonalds.app com.starbucks.mobilecard com.allrecipes.spinner | food eat recipe restaurant delivery
+s M30,24V34A4,4 0 0 0 38,34V24
+s M34,24V57
+s M47,57V24C51,26 52,31 52,38H47
+
+icon coffee | Coffee | Home & life | com.starbucks.mobilecard | coffee cafe tea
+s M26,33H48V44A8,8 0 0 1 40,52H34A8,8 0 0 1 26,44Z
+s M48,36H51A4,4 0 0 1 51,44H48
+s M32,24V28.5M37,24V28.5M42,24V28.5
+s M24,56H50
+
+icon home | Home | Home & life | com.google.android.apps.chromecast.app com.amazon.dee.app com.philips.lighting.hue2 io.homeassistant.companion.android com.ring.android com.nest.android | home house smart
+s M25,39L40.5,26L56,39
+s M29,36V54A2,2 0 0 0 31,56H50A2,2 0 0 0 52,54V36
+s M37,56V46H44V56
+
+icon heart | Heart | Home & life | com.google.android.apps.fitness com.samsung.android.app.health com.fitbit.FitbitMobile com.myfitnesspal.android com.headspace.android com.calm.android | health heart care wellness
+s M40.5,55.5L27.5,42.5A8.2,8.2 0 0 1 39.1,30.9L40.5,32.3L41.9,30.9A8.2,8.2 0 0 1 53.5,42.5Z
+
+icon fitness | Fitness | Home & life | com.strava com.nike.plusgps com.garmin.android.apps.connectmobile | fitness gym workout run
+s M24.5,36.5V44.5M56.5,36.5V44.5
+s M29,31H32A1,1 0 0 1 33,32V49A1,1 0 0 1 32,50H29A1,1 0 0 1 28,49V32A1,1 0 0 1 29,31Z
+s M49,31H52A1,1 0 0 1 53,32V49A1,1 0 0 1 52,50H49A1,1 0 0 1 48,49V32A1,1 0 0 1 49,31Z
+s M33,40.5H48
+
+icon moon | Sleep | Home & life | com.urbandroid.sleep | sleep night moon bedtime
+s M52,46A16,16 0 1 1 35,25.5A12.5,12.5 0 0 0 52,46Z
+
+icon medicine | Medicine | Home & life | com.medisafe.android.client com.walgreens.android com.cvs.launchers.cvs | pill medicine pharmacy doctor
+s M34.6,52.4L52.4,34.6A6.3,6.3 0 0 0 43.5,25.7L25.7,43.5A6.3,6.3 0 0 0 34.6,52.4Z
+s M34.6,34.6L43.5,43.5
+
+icon leaf | Leaf | Home & life | | nature plant garden leaf
+s M27,54C27,38 36,27 55,26C55,44 46,54 31,52
+s M27,54L42,39
+
+icon store | Shop | Home & life | | market shop store mall
+s M25,34L28,26H53L56,34
+s M25,34A3.9,3.9 0 0 0 32.75,34A3.9,3.9 0 0 0 40.5,34A3.9,3.9 0 0 0 48.25,34A3.9,3.9 0 0 0 56,34
+s M27.5,38V56H53.5V38
+s M36,56V47H45V56
+
+icon church | Church | Home & life | com.subsplash.thechurchapp com.planningcenter.services com.faithlife.logos | church faith pray worship
+s M40.5,22.5V31M37,25.5H44
+s M28,56V41L40.5,31L53,41V56Z
+s M36.5,56V48A4,4 0 0 1 44.5,48V56
+
+icon inbox | Inbox | Talk | | inbox
+s M24,44L29,28H52L57,44V53A3,3 0 0 1 54,56H27A3,3 0 0 1 24,53Z
+s M24,44H33L35.5,48.5H45.5L48,44H57
+
+icon send | Send | Talk | | send
+s M25,27L57,40.5L25,54L30,40.5Z
+s M30,40.5H43
+
+icon hashtag | Hashtag | Talk | | hashtag
+s M34,27L31,54M49,27L46,54M26,35H55M25,46.5H54
+
+icon handset | Handset | Talk | com.android.dialer com.google.android.dialer com.truecaller com.hiya.star | dialer phone call caller
+s M30,25H35L38,33L34,36C36,41 40,45 45,47L48,43L56,46V51A3,3 0 0 1 53,54C38,53 27,42 26,28A3,3 0 0 1 30,25Z
+
+icon voicemail | Voicemail | Talk | | voicemail
+s M38,42A6,6 0 1 1 26,42A6,6 0 1 1 38,42Z
+s M55,42A6,6 0 1 1 43,42A6,6 0 1 1 55,42Z
+s M32,48H49
+
+icon megaphone | Megaphone | Talk | | announce broadcast alert
+s M26,36H31L48,27V54L31,45H26A2,2 0 0 1 24,43V38A2,2 0 0 1 26,36Z
+s M31,36V45
+s M33,45.5L35.5,55H40L38,46.5
+s M52,36.5C54,38.5 54,42.5 52,44.5
+
+icon idcard | ID card | Talk | | id identity profile
+s M27,29H54A3,3 0 0 1 57,32V49A3,3 0 0 1 54,52H27A3,3 0 0 1 24,49V32A3,3 0 0 1 27,29Z
+s M38,37.5A3.5,3.5 0 1 1 31,37.5A3.5,3.5 0 1 1 38,37.5Z
+s M29,47A5.5,5.5 0 0 1 40,47
+s M44,37H52M44,43H52
+
+icon smiley | Smiley | Talk | | emoji smile fun
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+f M36.3,36A1.8,1.8 0 1 1 32.7,36A1.8,1.8 0 1 1 36.3,36Z
+f M48.3,36A1.8,1.8 0 1 1 44.7,36A1.8,1.8 0 1 1 48.3,36Z
+s M33.5,44.5C37,49.5 44,49.5 47.5,44.5
+
+icon headset | Headset | Talk | | support help desk
+s M27,45V40.5A13.5,13.5 0 0 1 54,40.5V45
+s M27,42H30A2,2 0 0 1 32,44V49A2,2 0 0 1 30,51H27Z
+s M54,42H51A2,2 0 0 0 49,44V49A2,2 0 0 0 51,51H54Z
+s M52,51C52,54 49.5,56 46,56H42
+
+icon document | Document | Work & tools | com.google.android.apps.docs.editors.docs com.adobe.reader | document pdf doc reader
+s M30,24H44L52,32V54A3,3 0 0 1 49,57H30A3,3 0 0 1 27,54V27A3,3 0 0 1 30,24Z
+s M44,24V32H52
+s M32,40H47M32,46H47M32,52H41
+
+icon clipboard | Clipboard | Work & tools | | clipboard copy
+s M30,28H51A2,2 0 0 1 53,30V54A2,2 0 0 1 51,56H30A2,2 0 0 1 28,54V30A2,2 0 0 1 30,28Z
+s M35,25H46V31H35Z
+s M33,38H48M33,44H48M33,50H42
+
+icon printer | Printer | Work & tools | | print printer
+s M32,33V25H49V33
+s M32,49H27A3,3 0 0 1 24,46V36A3,3 0 0 1 27,33H54A3,3 0 0 1 57,36V46A3,3 0 0 1 54,49H49
+s M32,42H49V56H32Z
+
+icon paperclip | Paperclip | Work & tools | | attach clip
+s M46,33V48A5.5,5.5 0 0 1 35,48V30A3.5,3.5 0 0 1 42,30V46.5A1.5,1.5 0 0 1 39,46.5V33
+
+icon link | Link | Work & tools | | link url
+s M38,45.5L35,48.5A5,5 0 0 1 28,41.5L33,36.5A5,5 0 0 1 40,36.5
+s M43,35.5L46,32.5A5,5 0 0 1 53,39.5L48,44.5A5,5 0 0 1 41,44.5
+s M36,45L45,36
+
+icon share | Share | Work & tools | | share send nearby
+s M53.5,30A3.5,3.5 0 1 1 46.5,30A3.5,3.5 0 1 1 53.5,30Z
+s M34.5,40.5A3.5,3.5 0 1 1 27.5,40.5A3.5,3.5 0 1 1 34.5,40.5Z
+s M53.5,51A3.5,3.5 0 1 1 46.5,51A3.5,3.5 0 1 1 53.5,51Z
+s M34,38.7L46.9,31.8M34,42.3L46.9,49.2
+
+icon trash | Trash | Work & tools | | trash delete clean cleaner
+s M26,31H55
+s M35,31V27.5A1.5,1.5 0 0 1 36.5,26H44.5A1.5,1.5 0 0 1 46,27.5V31
+s M29,31L31,54A2,2 0 0 0 33,56H48A2,2 0 0 0 50,54L52,31
+s M37,37.5V50M44,37.5V50
+
+icon archive | Archive | Work & tools | | archive zip unzip
+s M24,27H57V34H24Z
+s M27,34V54A2,2 0 0 0 29,56H52A2,2 0 0 0 54,54V34
+s M36,41H45
+
+icon tag | Tag | Money & shopping | | price deal coupon tag
+s M25,27A2,2 0 0 1 27,25H39L56,42L42,56L25,39Z
+s M34.5,32A2.5,2.5 0 1 1 29.5,32A2.5,2.5 0 1 1 34.5,32Z
+
+icon apps | Apps | Everyday | | launcher apps
+s M27,26H35A2,2 0 0 1 37,28V35A2,2 0 0 1 35,37H27A2,2 0 0 1 25,35V28A2,2 0 0 1 27,26Z
+s M46,26H54A2,2 0 0 1 56,28V35A2,2 0 0 1 54,37H46A2,2 0 0 1 44,35V28A2,2 0 0 1 46,26Z
+s M27,44H35A2,2 0 0 1 37,46V53A2,2 0 0 1 35,55H27A2,2 0 0 1 25,53V46A2,2 0 0 1 27,44Z
+s M46,44H54A2,2 0 0 1 56,46V53A2,2 0 0 1 54,55H46A2,2 0 0 1 44,53V46A2,2 0 0 1 46,44Z
+
+icon power | Power | Everyday | | power
+s M40.5,24V40
+s M33,30.5A13,13 0 1 0 48,30.5
+
+icon battery | Battery | Everyday | com.digibites.accubattery | battery
+s M26,32H51A2,2 0 0 1 53,34V47A2,2 0 0 1 51,49H26A2,2 0 0 1 24,47V34A2,2 0 0 1 26,32Z
+s M56,37V44
+f M28,36H35V45H28Z
+f M37,36H44V45H37Z
+
+icon wifi | Wi-Fi | Everyday | | wifi wireless hotspot
+s M24.5,35.5C33.5,26.5 47.5,26.5 56.5,35.5
+s M30,41.5C35.5,36 45.5,36 51,41.5
+s M35.5,47.5C38,45 43,45 45.5,47.5
+f M42.7,53A2.2,2.2 0 1 1 38.3,53A2.2,2.2 0 1 1 42.7,53Z
+
+icon bluetooth | Bluetooth | Everyday | | bluetooth
+s M33,32.5L48,47L40.5,54.5V26.5L48,34L33,48.5
+
+icon signal | Signal bars | Everyday | com.ookla.speedtest | network data speed
+S 4 round round M27,53V48M35,53V42M43,53V36M51,53V29
+
+icon eye | Eye | Everyday | | eye view vision
+s M24,40.5C28,33 34,29.5 40.5,29.5C47,29.5 53,33 57,40.5C53,48 47,51.5 40.5,51.5C34,51.5 28,48 24,40.5Z
+s M45.5,40.5A5,5 0 1 1 35.5,40.5A5,5 0 1 1 45.5,40.5Z
+
+icon fingerprint | Fingerprint | Everyday | | fingerprint biometric
+s M30,48C29,45.5 28.5,43 28.5,40.5A12,12 0 0 1 52.5,40.5V43
+s M34.5,52C33.5,48.5 33,45 33,41A7.5,7.5 0 0 1 48,41C48,45 47.5,49 46,53
+s M40.5,41C40.5,46 40,50.5 39,55
+
+icon user | Person | Everyday | | account profile user me
+s M46.5,33A6,6 0 1 1 34.5,33A6,6 0 1 1 46.5,33Z
+s M28,55V52A12.5,8 0 0 1 53,52V55
+
+icon info | Info | Everyday | | info about
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M40.5,38V50
+f M42.3,32A1.8,1.8 0 1 1 38.7,32A1.8,1.8 0 1 1 42.3,32Z
+
+icon question | Question | Everyday | | help question faq
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M35.5,35.5A5,5 0 1 1 42.5,40C41,40.8 40.5,42 40.5,43.5V45
+f M42.3,50.5A1.8,1.8 0 1 1 38.7,50.5A1.8,1.8 0 1 1 42.3,50.5Z
+
+icon warning | Warning | Everyday | | warning alert emergency safety
+s M40.5,25L57,54H24Z
+s M40.5,35V45
+f M42.3,49.5A1.8,1.8 0 1 1 38.7,49.5A1.8,1.8 0 1 1 42.3,49.5Z
+
+icon flag | Flag | Everyday | | flag report goal
+s M28,57V25
+s M28,27C34,23.5 40,30.5 47,27C50,25.5 53,25.5 55,26V43C53,42.5 50,42.5 47,44C40,47.5 34,40.5 28,44
+
+icon pushpin | Pushpin | Everyday | | pin board
+s M35,25H46M37,25V36L31,43H50L44,36V25M40.5,43V56
+
+icon magnet | Magnet | Everyday | | magnet attract
+s M29,26V41A11.5,11.5 0 0 0 52,41V26H45V41A4.5,4.5 0 0 1 36,41V26Z
+s M29,32H36M45,32H52
+
+icon darkmode | Dark mode | Everyday | | dark night theme contrast
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+f M40.5,24A16.5,16.5 0 0 1 40.5,57Z
+
+icon package | Package | Money & shopping | com.ups.mobile.android com.fedex.ida.android com.usps | package parcel delivery tracking shipping
+s M40.5,24.5L55,32V49L40.5,56.5L26,49V32Z
+s M26,32L40.5,40L55,32M40.5,40V56.5
+s M33,28.5L47.5,36
+
+icon navigate | Navigate | Travel | | navigation gps direction
+s M56,25L25,38.5L39,42L42.5,56Z
+
+icon crosshair | Crosshair | Everyday | | target aim locate find
+s M52.5,40.5A12,12 0 1 1 28.5,40.5A12,12 0 1 1 52.5,40.5Z
+s M40.5,24V32M40.5,49V57M24,40.5H32M49,40.5H57
+
+icon toggle | Switch | Everyday | | switch toggle control
+s M30,31H51A9.5,9.5 0 0 1 51,50H30A9.5,9.5 0 0 1 30,31Z
+s M56,40.5A5.5,5.5 0 1 1 45,40.5A5.5,5.5 0 1 1 56,40.5Z
+
+icon trophy | Trophy | Games & fun | | trophy award win score
+s M31,26H50V36A9.5,9.5 0 0 1 31,36Z
+s M31,29H26V31A6,6 0 0 0 32,37M50,29H55V31A6,6 0 0 1 49,37
+s M40.5,45.5V50
+s M33,50H48V55H33Z
+
+icon medal | Medal | Games & fun | | medal badge achievement
+s M33,25L37.5,37M48,25L43.5,37
+s M49,45.5A8.5,8.5 0 1 1 32,45.5A8.5,8.5 0 1 1 49,45.5Z
+s M44.5,45.5A4,4 0 1 1 36.5,45.5A4,4 0 1 1 44.5,45.5Z
+
+icon gift | Gift | Everyday | | gift present birthday
+s M26,36H55V42H26Z
+s M28,42V55H53V42
+s M40.5,36V55
+s M40.5,36C38,30 31,29 31,33C31,35.5 36,36 40.5,36C45,36 50,35.5 50,33C50,29 43,30 40.5,36Z
+
+icon cake | Cake | Everyday | | birthday cake party
+s M26,45H55V55H26Z
+s M28,45V38H53V45
+s M34,38V33M40.5,38V33M47,38V33
+f M35.3,29.5A1.3,1.8 0 1 1 32.7,29.5A1.3,1.8 0 1 1 35.3,29.5Z
+f M41.8,29.5A1.3,1.8 0 1 1 39.2,29.5A1.3,1.8 0 1 1 41.8,29.5Z
+f M48.3,29.5A1.3,1.8 0 1 1 45.7,29.5A1.3,1.8 0 1 1 48.3,29.5Z
+
+icon idea | Idea | Work & tools | | idea brain think
+s M35,47C31,44 29,40.5 29,37A11.5,11.5 0 0 1 52,37C52,40.5 50,44 46,47V51H35Z
+s M35.5,55H45.5
+s M38,43L40.5,39L43,43
+
+icon puzzle | Puzzle | Games & fun | | puzzle jigsaw
+s M27,32H35A4,4 0 1 1 43,32H51V40A4,4 0 1 0 51,48V55H43A4,4 0 1 1 35,55H27V48A4,4 0 1 1 27,40Z
+
+icon dice | Dice | Games & fun | | dice board game ludo
+s M28,26H53A2,2 0 0 1 55,28V53A2,2 0 0 1 53,55H28A2,2 0 0 1 26,53V28A2,2 0 0 1 28,26Z
+f M35.2,33A2.2,2.2 0 1 1 30.8,33A2.2,2.2 0 1 1 35.2,33Z
+f M50.2,33A2.2,2.2 0 1 1 45.8,33A2.2,2.2 0 1 1 50.2,33Z
+f M42.7,40.5A2.2,2.2 0 1 1 38.3,40.5A2.2,2.2 0 1 1 42.7,40.5Z
+f M35.2,48A2.2,2.2 0 1 1 30.8,48A2.2,2.2 0 1 1 35.2,48Z
+f M50.2,48A2.2,2.2 0 1 1 45.8,48A2.2,2.2 0 1 1 50.2,48Z
+
+icon palette | Palette | Work & tools | | paint art draw color
+s M40.5,24.5A16,16 0 1 0 40.5,56.5C43,56.5 44,55 44,53C44,50 46,48.5 49,48.5H52A5,5 0 0 0 57,43.5C57,33 49.5,24.5 40.5,24.5Z
+f M34,36A2,2 0 1 1 30,36A2,2 0 1 1 34,36Z
+f M41,30.5A2,2 0 1 1 37,30.5A2,2 0 1 1 41,30.5Z
+f M50,32A2,2 0 1 1 46,32A2,2 0 1 1 50,32Z
+f M33,45A2,2 0 1 1 29,45A2,2 0 1 1 33,45Z
+
+icon ruler | Ruler | Work & tools | | measure ruler level
+s M25,47L47,25L56,34L34,56Z
+s M31,41L34.5,44.5M35,37L37.5,39.5M39,33L42.5,36.5M43,29L45.5,31.5
+
+icon scissors | Scissors | Work & tools | | cut scissors
+s M35,49A4.5,4.5 0 1 1 26,49A4.5,4.5 0 1 1 35,49Z
+s M55,49A4.5,4.5 0 1 1 46,49A4.5,4.5 0 1 1 55,49Z
+s M33.5,45.5L49,25M47.5,45.5L32,25
+
+icon wrench | Wrench | Work & tools | | tools repair fix
+s M45,25A8,8 0 0 0 38.5,35.5L25.5,48.5A3,3 0 0 0 29.5,52.5L42.5,39.5A8,8 0 0 0 53,33L48,33.5L45.5,31L46,26Z
+
+icon gear | Gear | Work & tools | | gear cog system
+s M52.70,37.77L56.36,38.43L56.36,42.57L52.70,43.23L51.05,47.20L53.18,50.25L50.25,53.18L47.20,51.05L43.23,52.70L42.57,56.36L38.43,56.36L37.77,52.70L33.80,51.05L30.75,53.18L27.82,50.25L29.95,47.20L28.30,43.23L24.64,42.57L24.64,38.43L28.30,37.77L29.95,33.80L27.82,30.75L30.75,27.82L33.80,29.95L37.77,28.30L38.43,24.64L42.57,24.64L43.23,28.30L47.20,29.95L50.25,27.82L53.18,30.75L51.05,33.80Z
+s M45,40.5A4.5,4.5 0 1 1 36,40.5A4.5,4.5 0 1 1 45,40.5Z
+
+icon code | Code | Work & tools | com.github.android | code developer github git
+s M34,31L25,40.5L34,50M47,31L56,40.5L47,50M43,28L38,53
+
+icon terminal | Terminal | Work & tools | com.termux | terminal console shell
+s M27,27H54A3,3 0 0 1 57,30V51A3,3 0 0 1 54,54H27A3,3 0 0 1 24,51V30A3,3 0 0 1 27,27Z
+s M31,36L36.5,40.5L31,45M40,46H48
+
+icon robot | Robot | Work & tools | | robot bot
+s M29,33H52A3,3 0 0 1 55,36V50A3,3 0 0 1 52,53H29A3,3 0 0 1 26,50V36A3,3 0 0 1 29,33Z
+s M40.5,33V28
+f M42.5,26.5A2,2 0 1 1 38.5,26.5A2,2 0 1 1 42.5,26.5Z
+f M36.7,41.5A2.2,2.2 0 1 1 32.3,41.5A2.2,2.2 0 1 1 36.7,41.5Z
+f M48.7,41.5A2.2,2.2 0 1 1 44.3,41.5A2.2,2.2 0 1 1 48.7,41.5Z
+s M36,47.5H45
+s M23,39V47M58,39V47
+
+icon briefcase | Briefcase | Work & tools | com.indeed.android.jobsearch com.glassdoor.app | job work office business
+s M27,33H54A3,3 0 0 1 57,36V52A3,3 0 0 1 54,55H27A3,3 0 0 1 24,52V36A3,3 0 0 1 27,33Z
+s M34,33V29A2,2 0 0 1 36,27H45A2,2 0 0 1 47,29V33
+s M24,43H57
+
+icon hourglass | Hourglass | Everyday | | wait hourglass screen time
+s M30,25H51M30,56H51
+s M32,25C32,33 40.5,36 40.5,40.5C40.5,45 32,48 32,56M49,25C49,33 40.5,36 40.5,40.5C40.5,45 49,48 49,56
+
+icon scanner | Scanner | Work & tools | com.intsig.camscanner com.google.android.apps.docs.scanner | scan scanner
+s M25,32V27A2,2 0 0 1 27,25H32M49,25H54A2,2 0 0 1 56,27V32M56,49V54A2,2 0 0 1 54,56H49M32,56H27A2,2 0 0 1 25,54V49
+s M25,40.5H56
+
+icon table | Table | Work & tools | com.google.android.apps.docs.editors.sheets | sheet spreadsheet table sudoku
+s M26,26H55V55H26Z
+s M26,35.5H55M26,45.5H55M35.5,26V55M45.5,26V55
+
+icon slides | Slides | Work & tools | com.google.android.apps.docs.editors.slides | slides presentation
+s M24,27H57
+s M26,27V46H55V27
+s M40.5,46V51M33,57L40.5,51L48,57
+s M32,40L37,35L41,38L48,32
+
+icon graph | Trend | Money & shopping | | trend growth graph
+s M25,50L35,40L42,46L56,31
+s M48,31H56V39
+
+icon rain | Rain | Nature & weather | | rain weather forecast
+s M31,44H51A7,7 0 0 0 51.5,30.1A10,10 0 0 0 32.5,28A8,8 0 0 0 31,44Z
+s M33,49L31,55M41,49L39,55M49,49L47,55
+
+icon snowflake | Snowflake | Nature & weather | | snow winter cold ski
+s M40.5,24V57M26.2,32.25L54.8,48.75M26.2,48.75L54.8,32.25
+s M36.5,26.5L40.5,30.5L44.5,26.5M36.5,54.5L40.5,50.5L44.5,54.5
+
+icon wind | Wind | Nature & weather | | wind air
+s M24,35H46A5,5 0 1 0 41,30
+s M24,42H52A5,5 0 1 1 47,47
+s M24,49H38
+
+icon umbrella | Umbrella | Nature & weather | | umbrella insurance
+s M24.5,42C25,33 32,26 40.5,26C49,26 56,33 56.5,42C54,40 50.5,40 48.5,42C46.5,40 42.5,40 40.5,42C38.5,40 34.5,40 32.5,42C30.5,40 27,40 24.5,42Z
+s M40.5,42V52A3,3 0 0 1 34.5,52
+
+icon thermometer | Thermometer | Nature & weather | | temperature thermometer
+s M37,47V29A3.5,3.5 0 0 1 44,29V47A6.5,6.5 0 1 1 37,47Z
+s M40.5,37V50
+f M43.5,51.5A3,3 0 1 1 37.5,51.5A3,3 0 1 1 43.5,51.5Z
+
+icon lightning | Lightning | Nature & weather | | storm power energy electric
+s M44,24L30,43H40L37,57L51,38H41Z
+
+icon droplet | Droplet | Nature & weather | | water drop drink hydrate
+s M40.5,24C40.5,24 29,37 29,45A11.5,11.5 0 0 0 52,45C52,37 40.5,24 40.5,24Z
+
+icon tree | Tree | Nature & weather | | tree park forest outdoor
+s M40.5,24C34,24 29.5,29 30.5,34.5C27,36.5 26,41 28.5,44.5C31,48 36,48.5 40.5,46.5C45,48.5 50,48 52.5,44.5C55,41 54,36.5 50.5,34.5C51.5,29 47,24 40.5,24Z
+s M40.5,46.5V57M40.5,50.5L45.5,46
+
+icon tulip | Flower | Nature & weather | | flower plant bloom
+s M31,29L35.5,34L40.5,27L45.5,34L50,29V38A9.5,9.5 0 0 1 31,38Z
+s M40.5,47.5V57
+s M40.5,53C37,50 33,49.5 30,50.5C32,54 36,55 40.5,53Z
+
+icon mountain | Mountain | Nature & weather | com.alltrails.alltrails de.komoot.android | hike trail mountain outdoor
+s M24,54L36,32L43,44L47,38L57,54Z
+
+icon flame | Flame | Nature & weather | | fire hot flame
+s M40.5,24C42,31 50,35 50,45A9.5,9.5 0 0 1 31,45C31,39.5 34,36 36.5,33.5C37,37.5 38.5,39.5 41,40.5C40,35 40,29.5 40.5,24Z
+
+icon waves | Waves | Nature & weather | | sea ocean surf swim beach
+s M24,36C28,32 32,32 36,36C40,40 44,40 48,36C52,32 55,32 57,34
+s M24,46C28,42 32,42 36,46C40,50 44,50 48,46C52,42 55,42 57,44
+
+icon paw | Paw | Home & life | | pet dog cat vet paw
+s M40.5,41C35,41 30.5,47 31.5,51C32.5,55 37,53.5 40.5,53.5C44,53.5 48.5,55 49.5,51C50.5,47 46,41 40.5,41Z
+s M33,37A3,3.5 0 1 1 27,37A3,3.5 0 1 1 33,37Z
+s M39,30.5A3,3.5 0 1 1 33,30.5A3,3.5 0 1 1 39,30.5Z
+s M48,30.5A3,3.5 0 1 1 42,30.5A3,3.5 0 1 1 48,30.5Z
+s M54,37A3,3.5 0 1 1 48,37A3,3.5 0 1 1 54,37Z
+
+icon cat | Cat | Home & life | | cat kitten
+s M28,26L33,33C35.5,31.5 38,31 40.5,31C43,31 45.5,31.5 48,33L53,26C55,32 55,37 54,42C52.5,50 47,55 40.5,55C34,55 28.5,50 27,42C26,37 26,32 28,26Z
+f M37,41A1.8,1.8 0 1 1 33.4,41A1.8,1.8 0 1 1 37,41Z
+f M47.6,41A1.8,1.8 0 1 1 44,41A1.8,1.8 0 1 1 47.6,41Z
+s M39,46H42L40.5,48Z
+
+icon tooth | Tooth | Health & fitness | | dentist tooth teeth
+s M33,25C28,25 26,29.5 27,35C28,41 30,44 31,50C31.5,55 33,57 35,57C38,57 38,47 40.5,47C43,47 43,57 46,57C48,57 49.5,55 50,50C51,44 53,41 54,35C55,29.5 53,25 48,25C45,25 43.5,27 40.5,27C37.5,27 36,25 33,25Z
+
+icon footsteps | Steps | Health & fitness | | steps walk pedometer
+s M36,38A4.5,7.5 0 1 1 27,38A4.5,7.5 0 1 1 36,38Z
+s M34.5,50.5A3,3 0 1 1 28.5,50.5A3,3 0 1 1 34.5,50.5Z
+s M54,33A4.5,7.5 0 1 1 45,33A4.5,7.5 0 1 1 54,33Z
+s M52.5,45.5A3,3 0 1 1 46.5,45.5A3,3 0 1 1 52.5,45.5Z
+
+icon bed | Bed | Home & life | | bed hotel rest
+s M25,30V54
+s M25,46H56V54
+s M56,46V41A3,3 0 0 0 53,38H39V46
+s M28,38H35A1.5,1.5 0 0 1 36.5,39.5V46H28Z
+
+icon scale | Scale | Health & fitness | | weight scale diet
+s M27,26H54A2,2 0 0 1 56,28V53A2,2 0 0 1 54,55H27A2,2 0 0 1 25,53V28A2,2 0 0 1 27,26Z
+s M33,36A7.5,7.5 0 0 1 48,36Z
+s M40.5,36L43,32
+
+icon apple | Apple | Health & fitness | | diet nutrition fruit apple
+s M40.5,32C37,29.5 28,29.5 28,40C28,49 33.5,56 37,56C39,56 39.5,55 40.5,55C41.5,55 42,56 44,56C47.5,56 53,49 53,40C53,29.5 44,29.5 40.5,32Z
+s M40.5,32C40.5,28.5 42,26 45,25
+
+icon glass | Glass | Health & fitness | | water drink glass
+s M29,25H52L49,55H32Z
+s M30.5,36H50.5
+
+icon pulse | Pulse | Health & fitness | | pulse heart rate ecg
+s M24,41H32L36,32L43,50L47,41H57
+
+icon stethoscope | Stethoscope | Health & fitness | | doctor clinic medical telehealth
+s M29,25V35A8,8 0 0 0 45,35V25
+s M37,43V48A7,7 0 0 0 51,48V44
+s M54.5,40.5A3.5,3.5 0 1 1 47.5,40.5A3.5,3.5 0 1 1 54.5,40.5Z
+
+icon firstaid | First aid | Health & fitness | | first aid emergency hospital
+s M27,31H54A3,3 0 0 1 57,34V52A3,3 0 0 1 54,55H27A3,3 0 0 1 24,52V34A3,3 0 0 1 27,31Z
+s M35,31V27H46V31
+s M40.5,37V49M34.5,43H46.5
+
+icon bottle | Baby bottle | Health & fitness | | baby parent kids
+s M38,30C38,26 43,26 43,30
+s M35,30H46V34H35Z
+s M36,34H45A3,3 0 0 1 48,37V54A2,2 0 0 1 46,56H35A2,2 0 0 1 33,54V37A3,3 0 0 1 36,34Z
+s M33,42H38M33,48H38
+
+icon sofa | Sofa | Home & life | | furniture home sofa
+s M28,38V32A3,3 0 0 1 31,29H50A3,3 0 0 1 53,32V38
+s M24,41A3,3 0 0 1 30,41V45H51V41A3,3 0 0 1 57,41V52H24Z
+s M28,52V55M53,52V55
+
+icon lamp | Lamp | Home & life | | light lamp lights
+s M33,26H48L53,41H28Z
+s M40.5,41V54
+s M33,55H48
+
+icon plug | Plug | Home & life | | plug socket power outlet
+s M35,25V32M46,25V32
+s M30,32H51V40A10.5,10.5 0 0 1 30,40Z
+s M40.5,50.5V57
+
+icon washer | Washer | Home & life | | laundry washer wash
+s M28,24H53A2,2 0 0 1 55,26V55A2,2 0 0 1 53,57H28A2,2 0 0 1 26,55V26A2,2 0 0 1 28,24Z
+s M26,32H55
+s M48.5,45A8,8 0 1 1 32.5,45A8,8 0 1 1 48.5,45Z
+f M32.3,28A1.3,1.3 0 1 1 29.7,28A1.3,1.3 0 1 1 32.3,28Z
+f M37.3,28A1.3,1.3 0 1 1 34.7,28A1.3,1.3 0 1 1 37.3,28Z
+
+icon plant | Plant | Home & life | | plant garden grow
+s M31,43H50L47.5,56H33.5Z
+s M40.5,43V33
+s M40.5,36C37,30 32,29 29,30C30,35 35,37 40.5,36Z
+s M40.5,33C44,27 49,26 52,27C51,32 46,34 40.5,33Z
+
+icon shirt | Shirt | Home & life | | clothes fashion shirt wear
+s M33,25L24,30L27,38L31,36V56H50V36L54,38L57,30L48,25C47,28 44,30 40.5,30C37,30 34,28 33,25Z
+
+icon bath | Bath | Home & life | | bath bathroom
+s M24,40H57V45A9,9 0 0 1 48,54H33A9,9 0 0 1 24,45Z
+s M28,40V29A4,4 0 0 1 36,29
+s M30,54L28.5,57M51,54L52.5,57
+
+icon fridge | Fridge | Home & life | | fridge kitchen groceries
+s M30,24H51A2,2 0 0 1 53,26V55A2,2 0 0 1 51,57H30A2,2 0 0 1 28,55V26A2,2 0 0 1 30,24Z
+s M28,37H53
+s M33,29V33M33,42V48
+
+icon pot | Cooking pot | Home & life | | cook cooking kitchen meal
+s M27,37H54V50A6,6 0 0 1 48,56H33A6,6 0 0 1 27,50Z
+s M27,33H54M40.5,29V33
+s M27,41H24M54,41H57
+
+icon burger | Burger | Home & life | com.bk.android com.wendys.nutritionguide | burger fast food
+s M26,39C26,31 33,26 40.5,26C48,26 55,31 55,39Z
+s M25,44.5H56
+s M27,49H54V51A4,4 0 0 1 50,55H31A4,4 0 0 1 27,51Z
+
+icon pizza | Pizza | Home & life | com.dominospizza com.yum.pizzahut com.papajohns | pizza
+s M40.5,56L26,30C35,25 46,25 55,30Z
+s M28,34C36,30 45,30 53,34
+s M39,38.5A2,2 0 1 1 35,38.5A2,2 0 1 1 39,38.5Z
+s M47,40.5A2,2 0 1 1 43,40.5A2,2 0 1 1 47,40.5Z
+s M43,47A2,2 0 1 1 39,47A2,2 0 1 1 43,47Z
+
+icon ship | Ship | Travel | | ferry boat cruise ship
+s M24,46H57L52,55H29Z
+s M31,46V38H50V46
+s M36,38V31H45V38
+
+icon parking | Parking | Travel | com.spothero.spothero com.parkmobile.consumer | parking park
+s M34,55V27H43A8,8 0 0 1 43,43H34
+
+icon ticket | Ticket | Travel | com.ticketmaster.mobile.android.na com.stubhub com.eventbrite.attendee | ticket event concert show
+s M24,32A3,3 0 0 1 27,29H54A3,3 0 0 1 57,32V37A3.5,3.5 0 0 0 57,44V49A3,3 0 0 1 54,52H27A3,3 0 0 1 24,49V44A3.5,3.5 0 0 0 24,37Z
+s M45,31V34M45,38V43M45,47V50
+
+icon suitcase | Suitcase | Travel | com.kayak.android com.expedia.bookings com.tripit | trip travel luggage vacation
+s M28,32H53A2,2 0 0 1 55,34V53A2,2 0 0 1 53,55H28A2,2 0 0 1 26,53V34A2,2 0 0 1 28,32Z
+s M35,32V27.5A1.5,1.5 0 0 1 36.5,26H44.5A1.5,1.5 0 0 1 46,27.5V32
+s M33,32V55M48,32V55
+
+icon tent | Tent | Travel | | camp camping tent
+s M24,55L40.5,26L57,55Z
+s M40.5,40L33,55M40.5,40L48,55
+
+icon truck | Truck | Travel | | truck moving delivery freight
+s M24,30H43V48H24Z
+s M43,36H51L56,42V48H43
+s M33.5,51.5A3.5,3.5 0 1 1 26.5,51.5A3.5,3.5 0 1 1 33.5,51.5Z
+s M53.5,51.5A3.5,3.5 0 1 1 46.5,51.5A3.5,3.5 0 1 1 53.5,51.5Z
+
+icon evcharge | EV charging | Travel | com.chargepoint.network com.electrifyamerica com.plugshare.plugshareandroid | ev charging electric charger
+s M27,56V28A3,3 0 0 1 30,25H42A3,3 0 0 1 45,28V56M25,56H47
+s M37.5,31L33,40H39L35,49
+s M45,36H48A2,2 0 0 1 50,38V48A2.5,2.5 0 0 0 55,48V33
+
+icon trafficlight | Traffic light | Travel | | traffic driving
+s M35,24H46A2,2 0 0 1 48,26V55A2,2 0 0 1 46,57H35A2,2 0 0 1 33,55V26A2,2 0 0 1 35,24Z
+s M44,31A3.5,3.5 0 1 1 37,31A3.5,3.5 0 1 1 44,31Z
+s M44,40.5A3.5,3.5 0 1 1 37,40.5A3.5,3.5 0 1 1 44,40.5Z
+s M44,50A3.5,3.5 0 1 1 37,50A3.5,3.5 0 1 1 44,50Z
+
+icon road | Road | Travel | | road trip route
+s M33,56L37,25M48,56L44,25
+s M40.5,29V33M40.5,38V43M40.5,48V53
+
+icon anchor | Anchor | Travel | | marine boat sail anchor
+s M40.5,31V56M33,36H48
+s M26,45C26,52 33,56 40.5,56C48,56 55,52 55,45
+s M23,48L26,45L29,48M52,48L55,45L58,48
+s M44,27.5A3.5,3.5 0 1 1 37,27.5A3.5,3.5 0 1 1 44,27.5Z
+
+icon passport | Passport | Travel | | passport visa border
+s M30,24H50A2,2 0 0 1 52,26V55A2,2 0 0 1 50,57H30A2,2 0 0 1 28,55V26A2,2 0 0 1 30,24Z
+s M46,38A6,6 0 1 1 34,38A6,6 0 1 1 46,38Z
+s M34,38H46
+s M34,50H46
+
+icon dollar | Dollar | Money & shopping | | money dollar cash finance
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M44.5,35.5C43.5,34 42,33.5 40.5,33.5C38,33.5 36.5,35 36.5,36.8C36.5,41 44.5,39.5 44.5,44C44.5,46 42.8,47.5 40.5,47.5C38.5,47.5 37,46.8 36,45.5M40.5,31V33.5M40.5,47.5V50
+
+icon piggy | Piggy bank | Money & shopping | | savings save piggy
+s M27,40A13.5,11 0 0 1 52,36L56,35V44H53A13,11 0 0 1 46,51V55H41V52H37V55H32V50A12,11 0 0 1 27,40Z
+s M37,31H44
+f M49.3,39.5A1.3,1.3 0 1 1 46.7,39.5A1.3,1.3 0 1 1 49.3,39.5Z
+
+icon percent | Percent | Money & shopping | | discount percent tax
+s M29,52L52,29
+s M35,31A4,4 0 1 1 27,31A4,4 0 1 1 35,31Z
+s M54,50A4,4 0 1 1 46,50A4,4 0 1 1 54,50Z
+
+icon safe | Safe | Money & shopping | | safe vault secure
+s M27,26H54A2,2 0 0 1 56,28V51A2,2 0 0 1 54,53H27A2,2 0 0 1 25,51V28A2,2 0 0 1 27,26Z
+s M47.5,39.5A7,7 0 1 1 33.5,39.5A7,7 0 1 1 47.5,39.5Z
+s M40.5,35.5V39.5L43,42
+s M30,53V56M51,53V56
+
+icon crypto | Crypto | Money & shopping | com.coinbase.android com.binance.dev com.kraken.invest.app | crypto bitcoin wallet
+s M32,27V54H44A6.5,6.5 0 0 0 44,41H32M32,41H43A7,7 0 0 0 43,27H32
+s M37.5,23.5V27M43,23.5V27M37.5,54V57.5M43,54V57.5
+
+icon piechart | Pie chart | Money & shopping | | budget pie report analytics
+s M39,28A14,14 0 1 0 53,42H39Z
+s M43,24A14,14 0 0 1 57,38H43Z
+
+icon gem | Gem | Money & shopping | | gem diamond jewel premium
+s M31,27H50L56,35L40.5,55L25,35Z
+s M25,35H56M36,27L33,35L40.5,55L48,35L45,27
+
+icon barcode | Barcode | Money & shopping | | barcode loyalty card
+s M26,28V53M30,28V53M36,28V53M44,28V53M51,28V53M55,28V53
+S 4 butt round M40,28V53M47.5,28V53
+
+icon clapper | Clapperboard | Listen & watch | com.imdb.mobile | movie film cinema tickets
+s M25,36H56V54A2,2 0 0 1 54,56H27A2,2 0 0 1 25,54Z
+s M25,30H56V36H25Z
+s M31,30L35,36M39,30L43,36M47,30L51,36
+
+icon note | Music note | Listen & watch | | music song
+s M38,49V25C42,26 45,28.5 46,33
+s M38,49A4.5,4.5 0 1 1 29,49A4.5,4.5 0 1 1 38,49Z
+
+icon musicnotes | Music notes | Listen & watch | com.apple.android.music | music songs
+f M56.08,11.13L31.09,19.78L30.61,19.98L30.33,20.17L29.98,20.51L29.65,20.96L29.47,21.44L29.41,22.07L29.39,51.34L29.19,51.74L29.03,51.92L28.71,52.13L28.08,52.30L26.18,52.61L25.71,52.63L24.92,52.79L23.01,53.39L21.12,54.33L19.54,55.45L18.75,56.21L18.35,56.72L17.92,57.35L17.41,58.30L17.14,58.93L16.82,60.04L16.69,61.62L16.79,62.57L17.12,63.68L17.55,64.47L18.04,65.10L18.76,65.73L19.70,66.27L20.65,66.59L21.44,66.73L22.54,66.77L23.33,66.71L24.76,66.43L26.34,65.90L27.29,65.47L28.40,64.82L29.29,64.15L30.14,63.36L30.95,62.41L31.28,61.94L31.76,61.15L32.22,60.20L32.57,59.09L32.85,57.19L32.92,55.45L32.90,36.31L32.94,33.93L33.27,33.30L33.78,32.87L33.97,32.83L34.09,32.72L34.42,32.67L34.57,32.55L34.88,32.51L35.04,32.38L35.36,32.35L35.52,32.22L35.99,32.05L36.22,32.04L36.47,31.89L36.69,31.88L36.94,31.73L37.15,31.72L37.42,31.57L37.57,31.57L37.73,31.46L38.52,31.23L38.68,31.13L38.96,31.09L39.16,30.97L40.78,30.45L41.84,30.04L42.16,29.98L42.32,29.88L42.64,29.81L42.79,29.71L43.11,29.64L44.22,29.21L45.35,28.87L45.48,28.77L45.80,28.72L45.96,28.60L46.26,28.56L46.43,28.43L46.72,28.40L46.91,28.27L47.16,28.24L47.38,28.11L47.62,28.08L49.12,27.52L49.47,27.45L49.60,27.35L50.07,27.18L50.39,27.13L50.55,27.01L50.86,26.97L51.02,26.84L51.28,26.82L51.50,26.68L52.20,26.50L52.44,26.35L52.68,26.34L52.76,26.25L53.13,26.18L53.24,26.08L53.80,25.87L53.90,25.87L54.18,26.07L54.53,26.50L54.61,27.13L54.59,42.48L54.51,42.79L54.18,43.21L53.87,43.40L53.08,43.58L50.07,44.06L48.95,44.38L47.70,44.86L46.22,45.64L44.69,46.75L43.90,47.51L43.52,48.01L42.91,48.96L42.45,49.91L42.12,50.86L41.95,51.65L41.91,53.08L41.97,53.71L42.28,54.82L42.77,55.77L43.27,56.38L44.06,57.07L44.87,57.51L45.80,57.83L46.75,58.00L48.01,58.02L49.28,57.85L50.55,57.51L51.81,57.05L52.76,56.59L53.55,56.11L54.62,55.29L55.45,54.50L56.12,53.71L56.76,52.76L57.27,51.81L57.58,51.02L57.86,49.91L58.02,48.81L58.11,46.75L58.09,12.58L58.03,12.10L57.91,11.79L57.51,11.29L57.19,11.12L56.87,11.06Z
+
+icon guitar | Guitar | Listen & watch | com.ultimateguitar.tabs com.yousician.yousician | guitar chords tuner
+s M41.5,40.5C38.5,37.5 34,38.5 33,42C29,41.5 25.5,45 26.5,49C27.5,54 33,56.5 37,54.5C40,53 40.5,50 39.5,48C43,47 44.5,43.5 41.5,40.5Z
+f M36.6,47.5A1.6,1.6 0 1 1 33.4,47.5A1.6,1.6 0 1 1 36.6,47.5Z
+s M40,44L52,32
+s M50.5,28.5L54.5,32.5L56.5,30.5L52.5,26.5Z
+
+icon speaker | Speaker | Listen & watch | com.sonos.acr2 com.bose.bosemusic | speaker sonos bose
+s M30,24H51A2,2 0 0 1 53,26V55A2,2 0 0 1 51,57H30A2,2 0 0 1 28,55V26A2,2 0 0 1 30,24Z
+s M47.5,45A7,7 0 1 1 33.5,45A7,7 0 1 1 47.5,45Z
+s M43,31A2.5,2.5 0 1 1 38,31A2.5,2.5 0 1 1 43,31Z
+
+icon volume | Volume | Listen & watch | | volume sound audio equalizer
+s M26,35H32L41,27V54L32,46H26Z
+s M46,35C48,37.5 48,43.5 46,46
+s M50.5,31C54.5,35.5 54.5,45.5 50.5,50
+
+icon vinyl | Record | Listen & watch | | record vinyl dj
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M45.5,40.5A5,5 0 1 1 35.5,40.5A5,5 0 1 1 45.5,40.5Z
+f M42,40.5A1.5,1.5 0 1 1 39,40.5A1.5,1.5 0 1 1 42,40.5Z
+
+icon playlist | Playlist | Listen & watch | | playlist queue
+s M25,30H45M25,38H45M25,46H37
+s M51,49V31L56,29.5
+s M51,49A3.5,3.5 0 1 1 44,49A3.5,3.5 0 1 1 51,49Z
+
+icon piano | Piano | Listen & watch | | piano keys keyboard music
+s M25,27H56V54H25Z
+s M32.5,27V54M40.5,27V54M48.5,27V54
+f M30.5,27H34.5V41H30.5Z
+f M46.5,27H50.5V41H46.5Z
+
+icon film | Film | Listen & watch | | film reel video editor
+s M27,25H54V56H27Z
+s M31,25V56M50,25V56
+s M27,31H31M27,37H31M27,43H31M27,49H31M50,31H54M50,37H54M50,43H54M50,49H54
+
+icon broadcast | Broadcast | Listen & watch | | live stream broadcast
+s M34,33.5A9.5,9.5 0 0 0 34,47.5M47,33.5A9.5,9.5 0 0 1 47,47.5
+s M29,28.5A17,17 0 0 0 29,52.5M52,28.5A17,17 0 0 1 52,52.5
+f M43.5,40.5A3,3 0 1 1 37.5,40.5A3,3 0 1 1 43.5,40.5Z
+
+icon popcorn | Popcorn | Listen & watch | | popcorn movies cinema theater
+s M29,35H52L49,56H32Z
+s M36,35L37.5,56M45,35L43.5,56
+s M29,35C27,31 31,27 34,29C35,25 40,24 41.5,27.5C43,24.5 48,25 48,29C51,27 54.5,31 52,35
+
+icon openbook | Open book | Read & learn | com.amazon.kindle org.koreader.launcher com.flyersoft.moonreaderp com.overdrive.mobile.android.libby | ebook reader read books
+s M40.5,30C36,26.5 30,26 25,27V52C30,51 36,51.5 40.5,55C45,51.5 51,51 56,52V27C51,26 45,26.5 40.5,30Z
+s M40.5,30V55
+
+icon backpack | Backpack | Read & learn | | school backpack student
+s M30,36A10.5,10 0 0 1 51,36V54A2,2 0 0 1 49,56H32A2,2 0 0 1 30,54Z
+s M35.5,27.5A5,5 0 0 1 45.5,27.5V27
+s M34,44H47V51H34Z
+
+icon flask | Flask | Read & learn | | science lab chemistry
+s M35.5,25H45.5
+s M37.5,25V36L27,53A2,2 0 0 0 28.7,56H52.3A2,2 0 0 0 54,53L43.5,36V25
+s M31.5,46H49.5
+
+icon atom | Atom | Read & learn | | physics science atom
+s M24.5,40.5A16,6 0 1 0 56.5,40.5A16,6 0 1 0 24.5,40.5Z
+s M32.5,26.64A16,6 60 1 0 48.5,54.36A16,6 60 1 0 32.5,26.64Z
+s M48.5,26.64A16,6 120 1 0 32.5,54.36A16,6 120 1 0 48.5,26.64Z
+f M42.7,40.5A2.2,2.2 0 1 1 38.3,40.5A2.2,2.2 0 1 1 42.7,40.5Z
+
+icon glasses | Glasses | Read & learn | | glasses read vision
+s M38,44A6.5,6.5 0 1 1 25,44A6.5,6.5 0 1 1 38,44Z
+s M56,44A6.5,6.5 0 1 1 43,44A6.5,6.5 0 1 1 56,44Z
+s M38,43C39.5,41.5 41.5,41.5 43,43
+s M25.5,42L28,33M55.5,42L53,33
+
+icon cross | Cross | Faith | com.hallow.android com.bibleproject.app | prayer church catholic bible devotional
+s M40.5,24V57M30,34H51
+
+icon candle | Candle | Faith | | candle prayer
+s M35,36H46V56H35Z
+s M40.5,24C38,28 37.5,30.5 37.5,32A3,3 0 0 0 43.5,32C43.5,30.5 43,28 40.5,24Z
+
+icon crown | Crown | Faith | | crown king royal
+s M26,52L24,31L33,39L40.5,27L48,39L57,31L55,52Z
+
+icon dove | Dove | Faith | | dove peace spirit
+s M24,40C29,40 33,42 36,46C38,40 44,34 52,34L56,31L55,37C55,46 48,53 38,53H31L25,56L28,50C26,48 24.5,44 24,40Z
+f M51.3,38A1.3,1.3 0 1 1 48.7,38A1.3,1.3 0 1 1 51.3,38Z
+
+icon fish | Fish | Faith | | fish fishing ichthys
+s M23.5,33C31,47 46,50 56,40.5C46,31 31,34 23.5,48
+
+icon joystick | Joystick | Games & fun | | arcade retro emulator joystick
+s M27,47H54A2,2 0 0 1 56,49V54A2,2 0 0 1 54,56H27A2,2 0 0 1 25,54V49A2,2 0 0 1 27,47Z
+s M40.5,47V35
+s M45.5,30A5,5 0 1 1 35.5,30A5,5 0 1 1 45.5,30Z
+
+icon playingcard | Playing card | Games & fun | | cards solitaire poker
+s M30,25H51A2,2 0 0 1 53,27V54A2,2 0 0 1 51,56H30A2,2 0 0 1 28,54V27A2,2 0 0 1 30,25Z
+s M40.5,47L35,41.5A3.5,3.5 0 0 1 40,36.5L40.5,37L41,36.5A3.5,3.5 0 0 1 46,41.5Z
+
+icon balloon | Balloon | Games & fun | | party balloon celebrate
+s M40.5,24C34,24 30,29.5 30,35.5C30,42.5 35.5,48 40.5,48C45.5,48 51,42.5 51,35.5C51,29.5 47,24 40.5,24Z
+s M39,48L40.5,50.5L42,48
+s M40.5,50.5C38,53 43,54 40.5,57
+
+icon pawn | Pawn | Games & fun | com.chess | chess pawn board
+s M45,30A4.5,4.5 0 1 1 36,30A4.5,4.5 0 1 1 45,30Z
+s M37,35H44L45.5,48H35.5Z
+s M31,52H50V55H31Z
+
+icon wordgrid | Word grid | Games & fun | | word wordle crossword letters
+s M25,25H34V34H25ZM36,25H45V34H36ZM47,25H56V34H47Z
+s M25,36H34V45H25ZM36,36H45V45H36ZM47,36H56V45H47Z
+s M25,47H34V56H25ZM36,47H45V56H36ZM47,47H56V56H47Z
+f M37.5,37.5H43.5V43.5H37.5Z
+
+icon candy | Candy | Games & fun | com.king.candycrushsaga com.king.candycrushsodasaga | candy sweet crush
+s M47.5,40.5A7,7 0 1 1 33.5,40.5A7,7 0 1 1 47.5,40.5Z
+s M33.5,40.5L26,35V46Z
+s M47.5,40.5L55,35V46Z
+
+icon blocks | Blocks | Games & fun | com.block.juggle com.hungrystudio.block.puzzle | block tetris
+s M25,41H35V51H25Z
+s M35,41H45V51H35Z
+s M35,31H45V41H35Z
+s M45,41H55V51H45Z
+
+icon soccer | Soccer ball | Games & fun | com.espn.score_center com.onefootball.android.app com.fotmob.android | sports soccer football score
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M40.5,34.5L46,38.5L44,45H37L35,38.5Z
+s M40.5,34.5V24.5M46,38.5L55.5,35.5M44,45L50,53M37,45L31,53M35,38.5L25.5,35.5
+
+icon basketball | Basketball | Games & fun | | basketball nba
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M24,40.5H57M40.5,24V57
+s M29,29C33,34 33,47 29,52M52,29C48,34 48,47 52,52
+
+icon l_whatsapp | WhatsApp | App logos | com.whatsapp com.whatsapp.w4b | whatsapp
+s M28.51,47L26.5,54.5L36.37,53.6A15,15 0 1 0 28.51,47Z
+s M35.5,33.5C35.5,41 40,45.5 47.5,45.5L48.5,42.5L45,41L43.3,42.6C41.3,41.6 39.4,39.7 38.4,37.7L40,36L38.5,32.5Z
+
+icon l_telegram | Telegram | App logos | org.telegram.messenger org.thunderdog.challegram | telegram
+s M24.5,39.5L56.5,26.5L50.5,55L40.5,47.5Z
+s M56.5,26.5L36,44V53.5L40.5,47.5
+
+icon l_signal | Signal | App logos | org.thoughtcrime.securesms | signal
+s M32,49L29.5,53.5L35.43,51.38A12,12 0 1 0 32,49Z
+s M57.46,41.69A17.0,17.0 0 0 1 56.03,47.41M54.59,50.01A17.0,17.0 0 0 1 50.49,54.25M47.95,55.78A17.0,17.0 0 0 1 42.28,57.41M39.31,57.46A17.0,17.0 0 0 1 33.59,56.03M30.99,54.59A17.0,17.0 0 0 1 26.75,50.49M25.22,47.95A17.0,17.0 0 0 1 23.59,42.28M23.54,39.31A17.0,17.0 0 0 1 24.97,33.59M26.41,30.99A17.0,17.0 0 0 1 30.51,26.75M33.05,25.22A17.0,17.0 0 0 1 38.72,23.59M41.69,23.54A17.0,17.0 0 0 1 47.41,24.97M50.01,26.41A17.0,17.0 0 0 1 54.25,30.51M55.78,33.05A17.0,17.0 0 0 1 57.41,38.72
+
+icon l_messenger | Messenger | App logos | com.facebook.orca com.facebook.mlite | messenger
+s M27.51,47L25.5,54.5L35.37,53.6A15,15 0 1 0 27.51,47Z
+s M31.5,44.5L38.5,37L43,41.5L50,36.5L43,44L38.5,39.5Z
+
+icon l_instagram | Instagram | App logos | com.instagram.android com.instagram.lite | instagram
+s M32,25H49A7,7 0 0 1 56,32V49A7,7 0 0 1 49,56H32A7,7 0 0 1 25,49V32A7,7 0 0 1 32,25Z
+s M47.5,40.5A7,7 0 1 1 33.5,40.5A7,7 0 1 1 47.5,40.5Z
+f M51.8,31.5A1.8,1.8 0 1 1 48.2,31.5A1.8,1.8 0 1 1 51.8,31.5Z
+
+icon l_facebook | Facebook | App logos | com.facebook.katana com.facebook.lite | facebook
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M43.5,56.5V36.5A5,5 0 0 1 48.5,31.5H51
+s M37.5,43H50
+
+icon l_tiktok | TikTok | App logos | com.zhiliaoapp.musically com.ss.android.ugc.trill | tiktok
+s M43,25V48A6.5,6.5 0 1 1 36.5,41.5
+s M43,25C43.5,30.5 47,34 52.5,34.5
+
+icon l_snapchat | Snapchat | App logos | com.snapchat.android | snapchat
+s M40.5,25C34.5,25 31,29.5 31,35V38.5L28,38L27.5,39.5L31,41.5C30,45.5 27.5,48 24.5,49C25.5,50.5 27.5,50.5 29,51L30,53.5L33.5,53C35.5,53.5 37.5,56 40.5,56C43.5,56 45.5,53.5 47.5,53L51,53.5L52,51C53.5,50.5 55.5,50.5 56.5,49C53.5,48 51,45.5 50,41.5L53.5,39.5L53,38L50,38.5V35C50,29.5 46.5,25 40.5,25Z
+
+icon l_youtube | YouTube | App logos | com.google.android.youtube app.revanced.android.youtube com.google.android.apps.youtube.kids | youtube
+s M31,29H50A7,7 0 0 1 57,36V45A7,7 0 0 1 50,52H31A7,7 0 0 1 24,45V36A7,7 0 0 1 31,29Z
+s M37.5,34.5L46.5,40.5L37.5,46.5Z
+
+icon l_ytmusic | YouTube Music | App logos | com.google.android.apps.youtube.music | youtube music
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M50,40.5A9.5,9.5 0 1 1 31,40.5A9.5,9.5 0 1 1 50,40.5Z
+f M38,36L45,40.5L38,45Z
+
+icon l_netflix | Netflix | App logos | com.netflix.mediaclient | netflix
+S 4 round round M32,55.5V25.5L49,55.5V25.5
+
+icon l_primevideo | Prime Video | App logos | com.amazon.avod.thirdpartyclient com.amazon.avod | prime video
+s M35,28.5L50,38L35,47.5Z
+s M29.5,51C36,55 45,55 51.5,51
+s M48.8,50.3L51.6,50.9L51,53.7
+
+icon l_twitch | Twitch | App logos | tv.twitch.android.app | twitch
+s M28,25L25,31V53H31V57H35L39,53H45L55,43V25Z
+s M38,32V40M46,32V40
+
+icon l_spotify | Spotify | App logos | com.spotify.music com.spotify.lite | spotify
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M30,35.5C36.5,33 45,33.5 51.5,37
+s M31.5,41.5C37,39.5 44,40 49.5,43
+s M33,47.5C37.5,46 42.5,46.5 47,49
+
+icon l_soundcloud | SoundCloud | App logos | com.soundcloud.android | soundcloud
+s M41,51H51.5A6.5,6.5 0 0 0 51.5,38A9.5,9.5 0 0 0 41,33V51
+s M36.5,36V51M32,38.5V51M27.5,41V51
+
+icon l_shazam | Shazam | App logos | com.shazam.android | shazam
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M44.5,30.5L35.5,39.5A3,3 0 0 0 35.5,43.8L37.5,45.8
+s M36.5,50.5L45.5,41.5A3,3 0 0 0 45.5,37.2L43.5,35.2
+
+icon l_pandora | Pandora | App logos | com.pandora.android | pandora
+s M32,56V26H42A9,9 0 0 1 42,44H32
+
+icon l_audible | Audible | App logos | com.audible.application | audible
+s M25,40.5C33.5,31.5 47.5,31.5 56,40.5
+s M30.5,45.5C36,39.5 45,39.5 50.5,45.5
+s M36,50.5C38.5,47.5 42.5,47.5 45,50.5
+
+icon l_pocketcasts | Pocket Casts | App logos | au.com.shiftyjelly.pocketcasts | pocket casts
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M40.5,51A10.5,10.5 0 1 1 51,40.5
+s M40.5,46A5.5,5.5 0 1 1 46,40.5
+
+icon l_reddit | Reddit | App logos | com.reddit.frontpage | reddit
+s M27,45A13.5,9.5 0 1 0 54,45A13.5,9.5 0 1 0 27,45Z
+s M40.5,35.5L43,27L50,28.5
+s M55,28.5A2.5,2.5 0 1 1 50,28.5A2.5,2.5 0 1 1 55,28.5Z
+s M31,38.5A3,3 0 1 0 26,40.5
+s M50,38.5A3,3 0 1 1 55,40.5
+f M37,43.5A2,2 0 1 1 33,43.5A2,2 0 1 1 37,43.5Z
+f M48,43.5A2,2 0 1 1 44,43.5A2,2 0 1 1 48,43.5Z
+s M35.5,48.5Q40.5,51.5 45.5,48.5
+
+icon l_discord | Discord | App logos | com.discord | discord
+s M30,30C34,28.5 37,28 37,28L38,30H43L44,28C44,28 47,28.5 51,30C55,36 56.5,43 56,50C53,52.5 50,53.5 48,54L46.5,51.5C48,51 49.5,50.3 50.5,49.5C45,52.5 36,52.5 30.5,49.5C31.5,50.3 33,51 34.5,51.5L33,54C31,53.5 28,52.5 25,50C24.5,43 26,36 30,30Z
+f M37,41A2.5,3 0 1 1 32,41A2.5,3 0 1 1 37,41Z
+f M49,41A2.5,3 0 1 1 44,41A2.5,3 0 1 1 49,41Z
+
+icon l_pinterest | Pinterest | App logos | com.pinterest | pinterest
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M37,56.5L41.5,37.5
+s M34,45C32.5,43.5 31.5,41.5 31.5,39A9.5,9.5 0 0 1 50,39C50,45 46.5,49 42.5,49C40.5,49 39,48 38.5,46.5
+
+icon l_linkedin | LinkedIn | App logos | com.linkedin.android | linkedin
+s M28,25H53A3,3 0 0 1 56,28V53A3,3 0 0 1 53,56H28A3,3 0 0 1 25,53V28A3,3 0 0 1 28,25Z
+s M32.5,38.5V49.5
+f M34.3,32.5A1.8,1.8 0 1 1 30.7,32.5A1.8,1.8 0 1 1 34.3,32.5Z
+s M39.5,49.5V38.5M39.5,43.5A5,5 0 0 1 49.5,43.5V49.5
+
+icon l_threads | Threads | App logos | com.instagram.barcelona | threads
+s M45.5,40.5A5,5 0 1 1 35.5,40.5A5,5 0 1 1 45.5,40.5Z
+s M45.5,36V43A3.5,3.5 0 0 0 52.5,43V40.5A12,12 0 1 0 47,50.5
+
+icon l_gmail | Gmail | App logos | com.google.android.gm | gmail
+s M24.5,53V31.5A2.5,2.5 0 0 1 28.5,29.5L40.5,39L52.5,29.5A2.5,2.5 0 0 1 56.5,31.5V53H50.5V38.5L40.5,46.5L30.5,38.5V53Z
+
+icon l_outlook | Outlook | App logos | com.microsoft.office.outlook | outlook
+s M40,33H55A2,2 0 0 1 57,35V47A2,2 0 0 1 55,49H40
+s M42,35.5L49.5,41L57,35.5
+s M24,30H40V51H24Z
+s M35.5,40.5A3.5,5 0 1 1 28.5,40.5A3.5,5 0 1 1 35.5,40.5Z
+
+icon l_chrome | Chrome | App logos | com.android.chrome com.chrome.beta | chrome
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M46.5,40.5A6,6 0 1 1 34.5,40.5A6,6 0 1 1 46.5,40.5Z
+s M40.5,34.5H55
+s M35.3,43.5L28,30.9
+s M45.7,43.5L38.4,56.4
+
+icon l_google | Google | App logos | com.google.android.googlequicksearchbox | google
+s M51,30.5A14.5,14.5 0 1 0 55,40.5H41
+
+icon l_zoom | Zoom | App logos | us.zoom.videomeetings | zoom
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M32,35H43A2,2 0 0 1 45,37V44A2,2 0 0 1 43,46H32A2,2 0 0 1 30,44V37A2,2 0 0 1 32,35Z
+s M45,38.5L51,35V46L45,42.5
+
+icon l_teams | Teams | App logos | com.microsoft.teams | teams
+s M24,31H42V50H24Z
+s M28.5,36H37.5M33,36V45.5
+s M52.5,31.5A3.5,3.5 0 1 1 45.5,31.5A3.5,3.5 0 1 1 52.5,31.5Z
+s M42,38.5H55.5V45A6,6 0 0 1 44,47
+
+icon l_slack | Slack | App logos | com.Slack | slack
+S 4.5 round round M35.5,38.5V51
+S 4.5 round round M45.5,30V42.5
+S 4.5 round round M30,35.5H42.5
+S 4.5 round round M38.5,45.5H51
+f M47.8,51A2.3,2.3 0 1 1 43.2,51A2.3,2.3 0 1 1 47.8,51Z
+f M37.8,30A2.3,2.3 0 1 1 33.2,30A2.3,2.3 0 1 1 37.8,30Z
+f M32.3,45.5A2.3,2.3 0 1 1 27.7,45.5A2.3,2.3 0 1 1 32.3,45.5Z
+f M53.3,35.5A2.3,2.3 0 1 1 48.7,35.5A2.3,2.3 0 1 1 53.3,35.5Z
+
+icon l_notion | Notion | App logos | notion.id | notion
+s M26,26H49L55,32V55H32L26,49Z
+s M35.5,48.5V34L46,48.5V34
+
+icon l_chatgpt | ChatGPT | App logos | com.openai.chatgpt | chatgpt
+s M31.50,35.00L49.50,35.00A5.5,5.5 0 0 1 49.50,46.00L31.50,46.00A5.5,5.5 0 0 1 31.50,35.00Z
+s M40.76,29.96L49.76,45.54A5.5,5.5 0 0 1 40.24,51.04L31.24,35.46A5.5,5.5 0 0 1 40.76,29.96Z
+s M49.76,35.46L40.76,51.04A5.5,5.5 0 0 1 31.24,45.54L40.24,29.96A5.5,5.5 0 0 1 49.76,35.46Z
+
+icon l_canva | Canva | App logos | com.canva.editor | canva
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M47.5,35A8.5,8.5 0 1 0 47.5,46
+
+icon l_wikipedia | Wikipedia | App logos | org.wikipedia | wikipedia
+s M24.5,30L32,52L40.5,33L49,52L56.5,30
+
+icon l_onepassword | 1Password | App logos | com.onepassword.android com.agilebits.onepassword | 1password
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+S 4 round round M40.5,32.5V48.5
+
+icon l_uber | Uber | App logos | com.ubercab com.ubercab.driver | uber
+s M31,27V43A9.5,9.5 0 0 0 50,43V27
+
+icon l_doordash | DoorDash | App logos | com.dd.doordash | doordash
+s M25,33.5H46.5A7.5,7.5 0 0 1 46.5,48.5H36.5
+s M31,41H46
+
+icon l_mcdonalds | McDonald's | App logos | com.mcdonalds.app | mcdonald
+s M26,55V38C26,30 28.5,26 31.5,26C35.5,26 38.5,33 40.5,44C42.5,33 45.5,26 49.5,26C52.5,26 55,30 55,38V55
+
+icon l_amazon | Amazon | App logos | com.amazon.mShop.android.shopping in.amazon.mShop.android.shopping | amazon
+s M28,33H53L51.5,54A2,2 0 0 1 49.5,56H31.5A2,2 0 0 1 29.5,54Z
+s M35,36V30.5A5.5,5.5 0 0 1 46,30.5V36
+s M33.5,45C37.5,48.5 43.5,48.5 47.5,45
+s M45,44.3L47.8,44.8L47.4,47.6
+
+icon l_walmart | Walmart | App logos | com.walmart.android | walmart
+S 4 round round M40.5,26V35.5M40.5,45.5V55M28,33.3L36.2,38M44.8,43L53,47.7M28,47.7L36.2,43M44.8,38L53,33.3
+
+icon l_target | Target | App logos | com.target.ui | target
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M50.5,40.5A10,10 0 1 1 30.5,40.5A10,10 0 1 1 50.5,40.5Z
+f M44.5,40.5A4,4 0 1 1 36.5,40.5A4,4 0 1 1 44.5,40.5Z
+
+icon l_paypal | PayPal | App logos | com.paypal.android.p2pmobile | paypal
+s M32,53.5L36.5,25.5H46A7,7 0 0 1 46,39.5H38.8
+s M37,57L38.5,47.5H46.5A7,7 0 0 0 53,40.5
+
+icon l_venmo | Venmo | App logos | com.venmo | venmo
+s M29.5,28.5H34L37.5,49.5C41.5,43.5 45.5,36.5 45.5,31.5C45.5,30 45.2,28.8 44.7,28.2L50.5,27C51.2,28.5 51.5,30 51.5,32C51.5,38.5 46.5,47.5 41.5,54.5H35.5Z
+
+icon l_cashapp | Cash App | App logos | com.squareup.cash | cash app
+s M48,34C46.5,32 44,30.5 40.5,30.5C36.5,30.5 33.5,32.5 33.5,35.5C33.5,42 48,38.5 48,45.5C48,48.5 45,50.5 40.5,50.5C37,50.5 34.5,49.5 33,47.5
+s M42.5,25.5V30.5M38.5,50.5V55.5
+
+icon l_zelle | Zelle | App logos | com.zellepay.zelle | zelle
+s M32,32H49L32,49H49
+s M40.5,27V32M40.5,49V54
+
+icon l_duolingo | Duolingo | App logos | com.duolingo | duolingo
+s M27,30C27,28 29,27 31,28L35,30H46L50,28C52,27 54,28 54,30V46A13.5,11 0 0 1 27,46Z
+s M39.5,38A5,5 0 1 1 29.5,38A5,5 0 1 1 39.5,38Z
+s M51.5,38A5,5 0 1 1 41.5,38A5,5 0 1 1 51.5,38Z
+f M36.5,38.5A2,2 0 1 1 32.5,38.5A2,2 0 1 1 36.5,38.5Z
+f M48.5,38.5A2,2 0 1 1 44.5,38.5A2,2 0 1 1 48.5,38.5Z
+s M38,45.5L40.5,48.5L43,45.5Z
+
+icon l_strava | Strava | App logos | com.strava | strava
+s M25,50L35,29L45,50
+s M47.5,45L52,54L56.5,45
+
+icon l_airbnb | Airbnb | App logos | com.airbnb.android | airbnb
+s M40.5,25C38,25 37,27 35.5,30L27,48C24.5,53.5 30,58 35,54C37.5,52 39.5,49.5 40.5,47.5C41.5,49.5 43.5,52 46,54C51,58 56.5,53.5 54,48L45.5,30C44,27 43,25 40.5,25Z
+s M40.5,47.5C37,43 35.5,40 35.5,38A5,5 0 0 1 45.5,38C45.5,40 44,43 40.5,47.5Z
+
+icon l_booking | Booking.com | App logos | com.booking | booking
+s M31,26V55H42.5A7.5,7.5 0 0 0 42.5,40H31M31,40H41.5A7,7 0 0 0 41.5,26H31
+f M54.3,52.5A2.3,2.3 0 1 1 49.7,52.5A2.3,2.3 0 1 1 54.3,52.5Z
+
+icon l_pocket | Pocket | App logos | com.ideashower.readitlater.pro | pocket
+s M27,29H54V40A13.5,13.5 0 0 1 27,40Z
+s M33.5,37.5L40.5,44L47.5,37.5
+
+icon l_keep | Keep | App logos | com.google.android.keep | keep
+s M35,47C31,44 29,40.5 29,37A11.5,11.5 0 0 1 52,37C52,40.5 50,44 46,47V51H35Z
+s M35.5,55H45.5
+
+icon l_inkicons | Ink Icons | App logos | app.kompakt.tiles | ink icons
+s M40.5,24C40.5,24 29,37.5 29,46A11.5,11.5 0 0 0 52,46C52,37.5 40.5,24 40.5,24Z
+f M40.5,24C40.5,24 29,37.5 29,46A11.5,11.5 0 0 0 40.5,57.5Z
+
+icon l_wechat | WeChat | App logos | com.tencent.mm | wechat weixin
+s M44,35C43,30 38.5,26 32.5,26C26.5,26 24,30.5 24,34.5C24,37.5 25.5,40 28,41.5L27,45L31,42.8C32,43 33,43.2 34,43.2
+f M31,32.5A1.5,1.5 0 1 1 28,32.5A1.5,1.5 0 1 1 31,32.5Z
+f M37.5,32.5A1.5,1.5 0 1 1 34.5,32.5A1.5,1.5 0 1 1 37.5,32.5Z
+s M57,45A10.5,8.5 0 1 0 50.5,52.8L54.5,55.5L53.5,51C55.6,49.5 57,47.4 57,45Z
+f M43.9,43A1.4,1.4 0 1 1 41.1,43A1.4,1.4 0 1 1 43.9,43Z
+f M51.9,43A1.4,1.4 0 1 1 49.1,43A1.4,1.4 0 1 1 51.9,43Z
+
+icon l_skype | Skype | App logos | com.skype.raider | skype
+s M33,24.5A8.5,8.5 0 0 0 25,36.5A16,16 0 0 0 44.5,56A8.5,8.5 0 0 0 56,44.5A16,16 0 0 0 36.5,25A8.5,8.5 0 0 0 33,24.5Z
+s M46,34.5C45,32.5 43,31.5 40.5,31.5C37.5,31.5 35.5,33 35.5,35.3C35.5,40 46,38 46,44C46,46.5 43.8,48.5 40.5,48.5C37.5,48.5 35.5,47.3 34.5,45.5
+
+icon l_mastodon | Mastodon | App logos | org.joinmastodon.android com.keylesspalace.tusky app.tusky social.tootdroid | mastodon
+s M32,26H49A6,6 0 0 1 55,32V44A6,6 0 0 1 49,50H32A6,6 0 0 1 26,44V32A6,6 0 0 1 32,26Z
+s M33,50C33,54 38,56 46,55
+s M33.5,44V35.5A3.5,3.5 0 0 1 40.5,35.5V41M40.5,35.5A3.5,3.5 0 0 1 47.5,35.5V44
+
+icon l_bluesky | Bluesky | App logos | xyz.blueskyweb.app | bluesky
+s M40.5,38C37,31 30,25.5 26,26.5C23,27.5 24,35 26.5,39C29,43 34,43.5 37,42.5C33,44 29,47 32,51C35,55 39,50 40.5,46C42,50 46,55 49,51C52,47 48,44 44,42.5C47,43.5 52,43 54.5,39C57,35 58,27.5 55,26.5C51,25.5 44,31 40.5,38Z
+
+icon l_tumblr | Tumblr | App logos | com.tumblr | tumblr
+s M39,25V50A4,4 0 0 0 43,54H48
+s M33,34H47
+
+icon l_nextdoor | Nextdoor | App logos | com.nextdoor | nextdoor
+s M27,53V36L40.5,27L54,36V53
+s M34,53V43A6.5,6.5 0 0 1 47,43V53
+
+icon l_quora | Quora | App logos | com.quora.android | quora
+s M53,40A12.5,14 0 1 1 28,40A12.5,14 0 1 1 53,40Z
+s M41,47C44,52 47,55 52,55
+
+icon l_medium | Medium | App logos | com.medium.reader | medium
+f M41,40.5A9,9 0 1 1 23,40.5A9,9 0 1 1 41,40.5Z
+f M51,40.5A4.5,9 0 1 1 42,40.5A4.5,9 0 1 1 51,40.5Z
+f M57,40.5A1.8,8.5 0 1 1 53.4,40.5A1.8,8.5 0 1 1 57,40.5Z
+
+icon l_substack | Substack | App logos | com.substack.app | substack
+s M27,26H54M27,32.5H54
+s M27,39H54V56L40.5,48.5L27,56Z
+
+icon l_tidal | Tidal | App logos | com.aspiro.tidal | tidal
+f M24,37L29.5,31.5L35,37L29.5,42.5Z
+f M35,37L40.5,31.5L46,37L40.5,42.5Z
+f M46,37L51.5,31.5L57,37L51.5,42.5Z
+f M35,48L40.5,42.5L46,48L40.5,53.5Z
+
+icon l_iheart | iHeartRadio | App logos | com.clearchannel.iheartradio.controller | iheart
+s M40.5,51L31.5,42A5.7,5.7 0 0 1 39.5,34L40.5,35L41.5,34A5.7,5.7 0 0 1 49.5,42Z
+s M27,34C24.5,37.5 24.5,43.5 27,47
+s M54,34C56.5,37.5 56.5,43.5 54,47
+
+icon l_plex | Plex | App logos | com.plexapp.android | plex
+s M34,26H44L53,40.5L44,55H34L43,40.5Z
+
+icon l_vlc | VLC | App logos | org.videolan.vlc | vlc
+s M36,27H45L52,51H29Z
+s M33.5,37H47.5M31.5,44H49.5
+s M25,51H56V55H25Z
+
+icon l_paramount | Paramount+ | App logos | com.cbs.app com.cbs.ott | paramount
+s M27,51L36,37L41,44L45,39L54,51Z
+f M25.83,38.19A1.3,1.3 0 1 1 23.23,38.19A1.3,1.3 0 1 1 25.83,38.19Z
+f M28.31,33.65A1.3,1.3 0 1 1 25.71,33.65A1.3,1.3 0 1 1 28.31,33.65Z
+f M32.05,30.07A1.3,1.3 0 1 1 29.45,30.07A1.3,1.3 0 1 1 32.05,30.07Z
+f M36.69,27.79A1.3,1.3 0 1 1 34.09,27.79A1.3,1.3 0 1 1 36.69,27.79Z
+f M41.80,27.00A1.3,1.3 0 1 1 39.20,27.00A1.3,1.3 0 1 1 41.80,27.00Z
+f M46.91,27.79A1.3,1.3 0 1 1 44.31,27.79A1.3,1.3 0 1 1 46.91,27.79Z
+f M51.55,30.07A1.3,1.3 0 1 1 48.95,30.07A1.3,1.3 0 1 1 51.55,30.07Z
+f M55.29,33.65A1.3,1.3 0 1 1 52.69,33.65A1.3,1.3 0 1 1 55.29,33.65Z
+f M57.77,38.19A1.3,1.3 0 1 1 55.17,38.19A1.3,1.3 0 1 1 57.77,38.19Z
+
+icon l_crunchyroll | Crunchyroll | App logos | com.crunchyroll.crunchyroid | crunchyroll anime
+s M52.5,32A15,15 0 1 0 55.5,44
+s M53,40A6,6 0 1 1 41,40A6,6 0 1 1 53,40Z
+
+icon l_vimeo | Vimeo | App logos | com.vimeo.android.videoapp | vimeo
+s M25,33C28,30 30.5,28.5 32,30C34,32 35.5,49 38.5,49C42,49 52,36 53,31C54,26 49,24.5 44.5,28
+
+icon l_letterboxd | Letterboxd | App logos | com.letterboxd.letterboxd | letterboxd
+s M35,40.5A5.5,5.5 0 1 1 24,40.5A5.5,5.5 0 1 1 35,40.5Z
+s M46,40.5A5.5,5.5 0 1 1 35,40.5A5.5,5.5 0 1 1 46,40.5Z
+s M57,40.5A5.5,5.5 0 1 1 46,40.5A5.5,5.5 0 1 1 57,40.5Z
+
+icon l_goodreads | Goodreads | App logos | com.goodreads | goodreads
+s M48,36A7.5,7.5 0 1 1 33,36A7.5,7.5 0 1 1 48,36Z
+s M48,28.5V48A7.5,7.5 0 0 1 34,51.5
+
+icon l_gphotos | Google Photos | App logos | com.google.android.apps.photos | google photos
+s M40.5,40.5H28A6.25,6.25 0 0 1 40.5,40.5Z
+s M40.5,40.5V28A6.25,6.25 0 0 1 40.5,40.5Z
+s M40.5,40.5H53A6.25,6.25 0 0 1 40.5,40.5Z
+s M40.5,40.5V53A6.25,6.25 0 0 1 40.5,40.5Z
+
+icon l_lens | Google Lens | App logos | com.google.ar.lens | lens
+s M36,25H29A5,5 0 0 0 24,30V51A5,5 0 0 0 29,56H52A5,5 0 0 0 57,51V45
+s M46.5,40.5A6,6 0 1 1 34.5,40.5A6,6 0 1 1 46.5,40.5Z
+f M54.5,30A2.5,2.5 0 1 1 49.5,30A2.5,2.5 0 1 1 54.5,30Z
+
+icon l_word | Word | App logos | com.microsoft.office.word | word
+s M42,27H53A3,3 0 0 1 56,30V51A3,3 0 0 1 53,54H42
+s M45,35H52M45,40.5H52M45,46H52
+s M25,30H42V51H25Z
+s M28,35L30.5,46L33.5,38.5L36.5,46L39,35
+
+icon l_excel | Excel | App logos | com.microsoft.office.excel | excel
+s M42,27H53A3,3 0 0 1 56,30V51A3,3 0 0 1 53,54H42
+s M45,35H52M45,40.5H52M45,46H52
+s M25,30H42V51H25Z
+s M29,35.5L38,45.5M38,35.5L29,45.5
+
+icon l_powerpoint | PowerPoint | App logos | com.microsoft.office.powerpoint | powerpoint
+s M42,27H53A3,3 0 0 1 56,30V51A3,3 0 0 1 53,54H42
+s M45,35H52M45,40.5H52M45,46H52
+s M25,30H42V51H25Z
+s M30,46V35H34.5A3,3 0 0 1 34.5,41H30
+
+icon l_onenote | OneNote | App logos | com.microsoft.office.onenote | onenote
+s M42,27H53A3,3 0 0 1 56,30V51A3,3 0 0 1 53,54H42
+s M45,35H52M45,40.5H52M45,46H52
+s M25,30H42V51H25Z
+s M29,46V35L38,46V35
+
+icon l_dropbox | Dropbox | App logos | com.dropbox.android | dropbox
+s M32,27L24,32.5L32,38L40.5,32.5Z
+s M49,27L57,32.5L49,38L40.5,32.5Z
+s M32,38L24,43.5L32,49L40.5,43.5Z
+s M49,38L57,43.5L49,49L40.5,43.5Z
+s M32,51L40.5,56.5L49,51
+
+icon l_trello | Trello | App logos | com.trello | trello
+s M28,26H53A3,3 0 0 1 56,29V52A3,3 0 0 1 53,55H28A3,3 0 0 1 25,52V29A3,3 0 0 1 28,26Z
+s M31,31H38V48H31Z
+s M43,31H50V41H43Z
+
+icon l_asana | Asana | App logos | com.asana.app | asana
+s M46,31.5A5.5,5.5 0 1 1 35,31.5A5.5,5.5 0 1 1 46,31.5Z
+s M36.5,46A5.5,5.5 0 1 1 25.5,46A5.5,5.5 0 1 1 36.5,46Z
+s M55.5,46A5.5,5.5 0 1 1 44.5,46A5.5,5.5 0 1 1 55.5,46Z
+
+icon l_obsidian | Obsidian | App logos | md.obsidian | obsidian
+s M42,24L51,31L54,46L44,57L30,51L27,37Z
+s M42,24L37,45L44,57
+
+icon l_opera | Opera | App logos | com.opera.browser com.opera.mini.native com.opera.gx | opera
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M47,40.5A6.5,12.5 0 1 1 34,40.5A6.5,12.5 0 1 1 47,40.5Z
+
+icon l_vivaldi | Vivaldi | App logos | com.vivaldi.browser | vivaldi
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M31,33L40.5,50L50,33
+
+icon l_tor | Tor Browser | App logos | org.torproject.torbrowser org.torproject.android | tor onion
+s M52.5,44A12,12 0 1 1 28.5,44A12,12 0 1 1 52.5,44Z
+s M47.5,44A7,12 0 1 1 33.5,44A7,12 0 1 1 47.5,44Z
+s M43.5,44A3,12 0 1 1 37.5,44A3,12 0 1 1 43.5,44Z
+s M40.5,32C40.5,28 43,25.5 47,25
+
+icon l_lastpass | LastPass | App logos | com.lastpass.lpandroid | lastpass
+f M31.5,40.5A2.5,2.5 0 1 1 26.5,40.5A2.5,2.5 0 1 1 31.5,40.5Z
+f M39.5,40.5A2.5,2.5 0 1 1 34.5,40.5A2.5,2.5 0 1 1 39.5,40.5Z
+f M47.5,40.5A2.5,2.5 0 1 1 42.5,40.5A2.5,2.5 0 1 1 47.5,40.5Z
+S 3 round round M53,30V51
+
+icon l_nordvpn | NordVPN | App logos | com.nordvpn.android | nordvpn
+s M26,51A16,16 0 1 1 55,51
+s M30,50L39,32L45,43L48.5,38L52,45
+
+icon l_etsy | Etsy | App logos | com.etsy.android | etsy
+s M48,27H34V54H48M34,40.5H45
+
+icon l_instacart | Instacart | App logos | com.instacart.client | instacart
+s M27,52L44,35C47,38 47,42 44,45L31,56C29,56.5 26.5,54 27,52Z
+s M44,35L46,27M44,35L52,33M46,31L51,26
+
+icon l_shopify | Shopify | App logos | com.shopify.mobile com.shopify.arrive | shopify shop
+s M28,33H53L51,56H30Z
+s M35,33V29A5.5,5.5 0 0 1 46,29V33
+s M44,39.5C43,38.5 42,38 40.5,38C38.5,38 37,39 37,40.5C37,43.5 44,42.5 44,46C44,47.5 42.5,48.5 40.5,48.5C39,48.5 37.5,48 36.5,47
+
+icon l_dominos | Domino's | App logos | com.dominospizza | domino
+s M31,29L44,25L50,52L37,56Z
+s M34,42.5L47,38.5
+f M40.8,34A1.8,1.8 0 1 1 37.2,34A1.8,1.8 0 1 1 40.8,34Z
+f M41.3,49.5A1.8,1.8 0 1 1 37.7,49.5A1.8,1.8 0 1 1 41.3,49.5Z
+f M46.8,47A1.8,1.8 0 1 1 43.2,47A1.8,1.8 0 1 1 46.8,47Z
+
+icon l_tripadvisor | Tripadvisor | App logos | com.tripadvisor.tripadvisor | tripadvisor
+s M39,43A6.5,6.5 0 1 1 26,43A6.5,6.5 0 1 1 39,43Z
+s M55,43A6.5,6.5 0 1 1 42,43A6.5,6.5 0 1 1 55,43Z
+f M35,43A2.5,2.5 0 1 1 30,43A2.5,2.5 0 1 1 35,43Z
+f M51,43A2.5,2.5 0 1 1 46,43A2.5,2.5 0 1 1 51,43Z
+s M27,33C35,28 46,28 54,33
+s M38.5,48L40.5,51L42.5,48
+
+icon l_tesla | Tesla | App logos | com.teslamotors.tesla | tesla
+s M26,29C34,25.5 47,25.5 55,29
+s M40.5,30.5V56
+s M33,31L40.5,34.5L48,31
+
+icon l_chase | Chase | App logos | com.chase.sig.android | chase
+s M34,24.5H47L56.5,34V47L47,56.5H34L24.5,47V34Z
+s M35,35H46V46H35Z
+
+icon l_revolut | Revolut | App logos | com.revolut.revolut | revolut
+s M32,56V26H43A8,8 0 0 1 43,42H32M41,42L50,56
+
+icon l_robinhood | Robinhood | App logos | com.robinhood.android | robinhood
+s M53,25C41,26 31,33 29,47L27,56
+s M29,47C38,47 46,42 49,34
+s M35,38L43,37
+
+icon l_binance | Binance | App logos | com.binance.dev | binance
+s M40.5,35L46,40.5L40.5,46L35,40.5Z
+s M33,32L40.5,24.5L48,32
+s M33,49L40.5,56.5L48,49
+s M24.5,40.5L28,37L31.5,40.5L28,44Z
+s M49.5,40.5L53,37L56.5,40.5L53,44Z
+
+icon l_klarna | Klarna | App logos | com.myklarnamobile | klarna
+s M32,26V55
+s M48,26C48,33 43,40 33,41
+s M38,40C44,43 48,49 49,55
+
+icon l_fitbit | Fitbit | App logos | com.fitbit.FitbitMobile | fitbit
+f M31.0,40.5A2,2 0 1 1 27.0,40.5A2,2 0 1 1 31.0,40.5Z
+f M37.0,35.0A2,2 0 1 1 33.0,35.0A2,2 0 1 1 37.0,35.0Z
+f M37.0,40.5A2,2 0 1 1 33.0,40.5A2,2 0 1 1 37.0,40.5Z
+f M37.0,46.0A2,2 0 1 1 33.0,46.0A2,2 0 1 1 37.0,46.0Z
+f M43.0,29.5A2,2 0 1 1 39.0,29.5A2,2 0 1 1 43.0,29.5Z
+f M43.0,35.0A2,2 0 1 1 39.0,35.0A2,2 0 1 1 43.0,35.0Z
+f M43.0,40.5A2,2 0 1 1 39.0,40.5A2,2 0 1 1 43.0,40.5Z
+f M43.0,46.0A2,2 0 1 1 39.0,46.0A2,2 0 1 1 43.0,46.0Z
+f M43.0,51.5A2,2 0 1 1 39.0,51.5A2,2 0 1 1 43.0,51.5Z
+f M49.0,35.0A2,2 0 1 1 45.0,35.0A2,2 0 1 1 49.0,35.0Z
+f M49.0,40.5A2,2 0 1 1 45.0,40.5A2,2 0 1 1 49.0,40.5Z
+f M49.0,46.0A2,2 0 1 1 45.0,46.0A2,2 0 1 1 49.0,46.0Z
+f M55.0,40.5A2,2 0 1 1 51.0,40.5A2,2 0 1 1 55.0,40.5Z
+
+icon l_nike | Nike | App logos | com.nike.plusgps com.nike.omega com.nike.ntc | nike
+s M24,46C24,52 29,53 35,50.5L57,40C45,44 33,48 29,47.5C26,47.2 25.5,44.5 28,41C25.5,42.5 24,44 24,46Z
+
+icon l_oura | Oura | App logos | com.ouraring.oura | oura
+e M59.83,44.65A19.30,19.30 0 1 1 21.23,44.65A19.30,19.30 0 1 1 59.83,44.65ZM55.67,44.65A15.14,15.14 0 1 1 25.39,44.65A15.14,15.14 0 1 1 55.67,44.65Z
+f M30.83,17.01H50.18V21.21H30.83Z
+
+icon l_alexa | Alexa | App logos | com.amazon.dee.app | alexa
+s M31.6,53.2L28.5,57L35.2,55.06A15.5,15.5 0 1 0 31.6,53.2Z
+s M33.5,45.5A8.5,8.5 0 1 1 41,49
+
+icon l_speedtest | Speedtest | App logos | org.zwanoo.android.speedtest | speedtest
+s M27,50A15,15 0 1 1 54,50
+s M40.5,44L49,35.5
+f M42.5,44A2,2 0 1 1 38.5,44A2,2 0 1 1 42.5,44Z
+
+icon l_lightroom | Lightroom | App logos | com.adobe.lrmobile | lightroom
+s M28,26H53A3,3 0 0 1 56,29V52A3,3 0 0 1 53,55H28A3,3 0 0 1 25,52V29A3,3 0 0 1 28,26Z
+s M31,32V49H39
+s M43,49V39M43,42.5A5,5 0 0 1 50,39
+
+icon l_pokemongo | Pokémon GO | App logos | com.nianticlabs.pokemongo | pokemon
+s M57,40.5A16.5,16.5 0 1 1 24,40.5A16.5,16.5 0 1 1 57,40.5Z
+s M24,40.5H34.5M46.5,40.5H57
+s M46.5,40.5A6,6 0 1 1 34.5,40.5A6,6 0 1 1 46.5,40.5Z
+
+icon l_roblox | Roblox | App logos | com.roblox.client | roblox
+s M30,24.5L56.5,30L51,56.5L24.5,51Z
+s M37,36.5L44,38L42.5,45L35.5,43.5Z
+
+icon l_minecraft | Minecraft | App logos | com.mojang.minecraftpe | minecraft
+s M40.5,25L55,33V49L40.5,57L26,49V33Z
+s M26,33L40.5,41L55,33M40.5,41V57
+s M26,38L29.5,41L32.5,39.5L36,43.5L40.5,45.5L44,43L47.5,44.5L51,41L55,38
+
+icon l_amongus | Among Us | App logos | com.innersloth.spacemafia | among us
+s M31,33A9.5,9.5 0 0 1 50,33V53A2,2 0 0 1 48,55H43V50H38V55H33A2,2 0 0 1 31,53Z
+s M38,33H51A3.5,3.5 0 0 1 51,40H38A3.5,3.5 0 0 1 38,33Z
+s M31,37H27V49H31
+
+icon l_perplexity | Perplexity | App logos | ai.perplexity.app.android | perplexity
+s M40.5,24V57
+s M27,33H54
+s M30,26L40.5,33L51,26
+s M28.5,33V48L40.5,40.5L52.5,48V33
+
+icon l_metaai | Meta AI | App logos | com.facebook.stella | meta ai
+S 4.5 round round M53.5,40.5A13,13 0 1 1 27.5,40.5A13,13 0 1 1 53.5,40.5Z
+
+icon antenna | Antenna | Listen & watch | de.danoeh.antennapod | antenna signal
+s M40.5,40.5V57M34,57L40.5,40.5L47,57
+f M43,38A2.5,2.5 0 1 1 38,38A2.5,2.5 0 1 1 43,38Z
+s M34.5,32A8.5,8.5 0 0 1 46.5,32
+s M30,27.5A14.5,14.5 0 0 1 51,27.5

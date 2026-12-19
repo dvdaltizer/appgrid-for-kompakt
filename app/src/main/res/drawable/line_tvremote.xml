@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The TV Remote app's own icon (KompaktRemote), copied unchanged: Apple's Siri Remote, as in the Apple TV Remote icon, in the Kompakt's icon style: Mudita's tile outline,
+     a slim remote outline inside it, a solid clickpad, then its buttons (two, then one beside the volume
+     rocker, then one), all within the remote. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="18.4" android:translateY="18.4" android:scaleX="0.879" android:scaleY="0.879">
+        <path android:fillColor="#000000" android:fillType="evenOdd"
+            android:pathData="M19.25,2.5C9.999,2.5 2.5,9.999 2.5,19.25V61.75C2.5,71.001 9.999,78.5 19.25,78.5H61.75C71.001,78.5 78.5,71.001 78.5,61.75V19.25C78.5,9.999 71.001,2.5 61.75,2.5H19.25ZM0,19.25C0,8.619 8.619,0 19.25,0H61.75C72.382,0 81,8.619 81,19.25V61.75C81,72.382 72.382,81 61.75,81H19.25C8.619,81 0,72.382 0,61.75V19.25Z" />
+    </group>
+    <path android:strokeColor="#000000" android:strokeWidth="2.6" android:fillColor="#00000000"
+        android:pathData="M48,29 H60 A6,6 0 0 1 66,35 V77 A6,6 0 0 1 60,83 H48 A6,6 0 0 1 42,77 V35 A6,6 0 0 1 48,29 Z" />
+    <path android:fillColor="#000000" android:pathData="M54,41 m-7.6,0 a7.6,7.6 0 1,0 15.2,0 a7.6,7.6 0 1,0 -15.2,0" />
+    <path android:fillColor="#000000" android:pathData="M49.5,55 m-2.9,0 a2.9,2.9 0 1,0 5.8,0 a2.9,2.9 0 1,0 -5.8,0" />
+    <path android:fillColor="#000000" android:pathData="M58.5,55 m-2.9,0 a2.9,2.9 0 1,0 5.8,0 a2.9,2.9 0 1,0 -5.8,0" />
+    <path android:fillColor="#000000" android:pathData="M49.5,63.5 m-2.9,0 a2.9,2.9 0 1,0 5.8,0 a2.9,2.9 0 1,0 -5.8,0" />
+    <path android:fillColor="#000000" android:pathData="M49.5,72 m-2.9,0 a2.9,2.9 0 1,0 5.8,0 a2.9,2.9 0 1,0 -5.8,0" />
+    <path android:strokeColor="#000000" android:strokeWidth="5.8" android:strokeLineCap="round" android:pathData="M58.5,63.5 V72" />
+</vector>

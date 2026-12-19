@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A shopping bag with a triangular "A", for Aurora Store. In the Kompakt's own icon style: the launcher-size
+     rounded-square outline with the glyph drawn in black lines, centred. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Mudita's own tile outline (from its 81x81 app icons), scaled like the Mudita-artwork tiles so every tile
+         has the same line weight and corner radius. -->
+    <group android:translateX="18.4" android:translateY="18.4" android:scaleX="0.879" android:scaleY="0.879">
+        <path android:fillColor="#000000" android:fillType="evenOdd"
+            android:pathData="M19.25,2.5C9.999,2.5 2.5,9.999 2.5,19.25V61.75C2.5,71.001 9.999,78.5 19.25,78.5H61.75C71.001,78.5 78.5,71.001 78.5,61.75V19.25C78.5,9.999 71.001,2.5 61.75,2.5H19.25ZM0,19.25C0,8.619 8.619,0 19.25,0H61.75C72.382,0 81,8.619 81,19.25V61.75C81,72.382 72.382,81 61.75,81H19.25C8.619,81 0,72.382 0,61.75V19.25Z" />
+    </group>
+    <!-- Bag: rim, tapered body and handle. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M36,44 H72 L68,70 A2,2 0 0 1 66,71.5 H42 A2,2 0 0 1 40,70 Z" />
+    <path android:strokeColor="#000000" android:strokeWidth="2.6" android:strokeLineCap="round"
+        android:pathData="M46,44 V42 A8,8 0 0 1 62,42 V44" />
+    <!-- The "A". -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M47,65 L54,51 L61,65 M50,60 H58" />
+</vector>

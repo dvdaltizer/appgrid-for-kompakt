@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/words.py from its one table of every language. Change the words there, not here. -->
+<resources>
+    <string name="app_name" translatable="false">App Grid</string>
+    <string name="made_by_value" translatable="false">Slow Pixels (David Altizer)</string>
+    <string name="support_email" translatable="false">david@slowpixels.com</string>
+    <string name="coffee_address" translatable="false">slowpixels.com/coffee</string>
+    <!-- The sliders key under the grid, and the title of the settings screen. -->
+    <string name="settings">Settings</string>
+    <!-- Read out for the round arrow key that turns back a page. -->
+    <string name="page_previous">Previous page</string>
+    <!-- Read out for the round arrow key that turns to the next page. -->
+    <string name="page_next">Next page</string>
+    <!-- Read out for the page dots. %1$d: this page, %2$d: how many pages. -->
+    <string name="page_of">Page %1$d of %2$d</string>
+    <!-- Read out as what holding an app does: it opens the sheet with Move, Hide and so on. -->
+    <string name="options">Options</string>
+    <!-- Read out for the app that is being moved. -->
+    <string name="state_moving">Moving</string>
+    <!-- Read out for the empty space after the last app while moving: a tap puts the app at the end. -->
+    <string name="move_put_last">Put it last</string>
+    <!-- Read out for the X key that ends moving. -->
+    <string name="move_stop">Stop moving</string>
+    <!-- Read out for an app's badge. %d: how many notifications it has waiting. -->
+    <plurals name="notifications">
+        <item quantity="one">%d notification</item>
+        <item quantity="other">%d notifications</item>
+    </plurals>
+    <!-- Button. Then a tap on another place puts the app there. -->
+    <string name="move">Move</string>
+    <!-- Read out for a picture in Change icon: the app's own icon. -->
+    <string name="show_own_icon">Show its own icon</string>
+    <!-- Read out for a picture in Change icon: a calendar page with today's day on it. -->
+    <string name="show_todays_date">Show today\'s date</string>
+    <!-- Button, and the title of the screen it opens (about 20 characters): choose the picture the app shows. -->
+    <string name="change_icon">Change icon</string>
+    <!-- Button in the hold sheet, and the title of its screen: give the app a name of your own. -->
+    <string name="rename">Rename</string>
+    <!-- Read out for a picture in Change icon: the app's first letter in a rounded square. -->
+    <string name="show_letter">Show its first letter</string>
+    <!-- Button: takes the app off the grid. -->
+    <string name="hide">Hide</string>
+    <!-- Button in the hold sheet, only while the app has a badge: clears that app's notifications. -->
+    <string name="clear_notifications">Clear notifications</string>
+    <!-- Button in the hold sheet: asks Android to remove the app from the phone (Android asks to be sure). -->
+    <string name="uninstall">Uninstall</string>
+    <!-- Button: opens Android's own page about the app. -->
+    <string name="app_info">App info</string>
+    <!-- Button, the black one at the foot of the sheet. -->
+    <string name="cancel">Cancel</string>
+    <!-- Row and screen title: how many apps across. -->
+    <string name="grid">Grid</string>
+    <!-- Row and screen title: the order the apps are in. -->
+    <string name="order">Order</string>
+    <!-- A choice of order: alphabetical. -->
+    <string name="order_az">A to Z</string>
+    <!-- A choice of order: the one the person made by moving apps. Agrees with the word for Order. -->
+    <string name="order_own">Your own</string>
+    <!-- Row and screen title (about 18 characters): which apps show today's date in place of their icon. Also read out for such an app. -->
+    <string name="todays_date">Today\'s date</string>
+    <!-- Value of the Today's date row when no app shows it. -->
+    <string name="none">None</string>
+    <!-- Value of a row: how many apps. %d: the number. -->
+    <plurals name="apps">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apps</item>
+    </plurals>
+    <!-- Row and screen title: the small number on an app's corner for its waiting notifications. Use the word phones use for it in your language. -->
+    <string name="badges">Badges</string>
+    <!-- Value of the Badges row: they are on. Agrees with the word for Badges. -->
+    <string name="badges_on">On</string>
+    <!-- Value of the Badges row: they are off. -->
+    <string name="badges_off">Off</string>
+    <!-- Row and screen title (about 19 characters): a switch for each app, to show it on the grid or not. -->
+    <string name="show_apps">Show apps</string>
+    <!-- A value: so many of so many, such as 59 of 82 apps shown. -->
+    <string name="count_of">%1$d of %2$d</string>
+    <!-- Row and screen title. -->
+    <string name="about">About</string>
+    <!-- Value beside a grid size: how many apps fit on a page. %d: 12, 20, 30 or more. -->
+    <string name="per_page">%d a page</string>
+    <!-- Heading over the choices of how many apps across the grid (3 to 6). -->
+    <string name="across">Across</string>
+    <!-- Heading over the choices of how many rows down the grid. -->
+    <string name="down">Down</string>
+    <!-- The first choice under Down: as many rows as fit on the page. -->
+    <string name="rows_fill">Fill the page</string>
+    <!-- Button, black: keep the name typed in. -->
+    <string name="save">Save</string>
+    <!-- Button under Save: give the app back the name it came with. -->
+    <string name="own_name">Use its own name</string>
+    <!-- A line under the name box of an app you renamed. %1$s: the name the app came with. -->
+    <string name="own_name_is">Its own name is %1$s.</string>
+    <!-- A switch: the apps' names under their icons. -->
+    <string name="names">Names</string>
+    <!-- A switch: apps whose icon is in colour show a black line drawing instead, as Mudita's own icons are drawn. -->
+    <string name="line_icons">Line icons</string>
+    <!-- A sentence under the choices of order. Use your word for the Move button. -->
+    <string name="order_note">Hold an app and choose Move to place it.</string>
+    <!-- Heading over the pictures that suit this app best. -->
+    <string name="icons_suggested">Suggested</string>
+    <!-- Heading over pictures of talking and messages. -->
+    <string name="group_talk">Talk</string>
+    <!-- Heading over everyday pictures (clock, folder, lock, search). -->
+    <string name="group_everyday">Everyday</string>
+    <!-- Heading over pictures of music, podcasts and video. -->
+    <string name="group_listen">Listen &amp; watch</string>
+    <!-- Heading over pictures of books, news and school. -->
+    <string name="group_read">Read &amp; learn</string>
+    <!-- Heading over pictures of maps, cars and planes. -->
+    <string name="group_travel">Travel</string>
+    <!-- Heading over pictures of banks, cards and shops. -->
+    <string name="group_money">Money &amp; shopping</string>
+    <!-- Heading over pictures of home and family life. -->
+    <string name="group_home">Home &amp; life</string>
+    <!-- Heading over pictures of work and tools. -->
+    <string name="group_work">Work &amp; tools</string>
+    <!-- Heading over pictures of games and play. -->
+    <string name="group_games">Games &amp; fun</string>
+    <!-- Heading over pictures of nature and weather. -->
+    <string name="group_nature">Nature &amp; weather</string>
+    <!-- Heading over pictures of health, sleep and exercise. -->
+    <string name="group_health">Health &amp; fitness</string>
+    <!-- Heading over pictures of faith (a church, a cross, prayer). -->
+    <string name="group_faith">Faith</string>
+    <!-- Heading over the logos of particular apps, drawn in lines. -->
+    <string name="group_logos">App logos</string>
+    <!-- Row: opens Android's own page of this name. Use Android's words for it in your language. -->
+    <string name="notification_access">Notification access</string>
+    <!-- Value of the Notification access row: it is on. Agrees with the word for access. -->
+    <string name="access_on">On</string>
+    <!-- Value of the Notification access row: it is off. -->
+    <string name="access_off">Off</string>
+    <!-- Row under Badges: opens a switch for each app. -->
+    <string name="apps_row">Apps</string>
+    <!-- Value of the Apps row: every app shows its badge. -->
+    <string name="all">All</string>
+    <!-- Row under Badges: clears every app's notifications, after asking. -->
+    <string name="clear_all">Clear all notifications</string>
+    <!-- Title of the sheet that row opens: a question, two lines at most. -->
+    <string name="clear_all_ask">Clear all notifications?</string>
+    <!-- The line under that question, on a Mudita phone only: Mudita's own inbox is left as it is. Notification Inbox is MuditaOS's name for it. -->
+    <string name="clear_all_inbox">Your Notification Inbox keeps its own list.</string>
+    <!-- Button in that sheet: clears them. -->
+    <string name="clear">Clear</string>
+    <!-- A sentence under the Notification access row while it is off. %1$s: the app's name (twice). -->
+    <string name="badges_note">Turn it on for %1$s, and each app shows how many notifications it has waiting. %1$s counts them and never reads what they say.</string>
+    <!-- Screen title (about 19 characters): the list of apps, each with a switch for its badge. -->
+    <string name="apps_with_badges">Apps with badges</string>
+    <!-- Label over the app's name. -->
+    <string name="about_app">App</string>
+    <!-- Label over the version number. -->
+    <string name="about_version">Version</string>
+    <!-- Label over: Slow Pixels (David Altizer). -->
+    <string name="about_made_by">Made by</string>
+    <!-- Label over the email address to write to. -->
+    <string name="about_questions">Questions</string>
+    <!-- Label over the one-line privacy summary. -->
+    <string name="about_privacy">Privacy</string>
+    <!-- The privacy summary: two short sentences. -->
+    <string name="about_privacy_value">No internet. Nothing leaves this phone.</string>
+    <!-- Row: opens the privacy policy. -->
+    <string name="doc_privacy">Privacy policy</string>
+    <!-- The privacy policy's screen title: about 19 characters, shorter than the row if need be. -->
+    <string name="doc_privacy_title">Privacy policy</string>
+    <!-- Row: opens the terms of use. -->
+    <string name="doc_terms">Terms of use</string>
+    <!-- The terms' screen title: about 19 characters. -->
+    <string name="doc_terms_title">Terms of use</string>
+    <!-- Row: opens the open-source licence notices. -->
+    <string name="doc_licences">Open-source licences</string>
+    <!-- The licences' screen title: about 19 characters. -->
+    <string name="doc_licences_title">Open-source licences</string>
+    <!-- First line of the privacy policy, terms and licences when the phone isn't in English: they are only in English. -->
+    <string name="doc_in_english">This document is in English.</string>
+    <!-- Row and screen title (about 19 characters): a way to leave a tip. -->
+    <string name="coffee">Buy me a coffee</string>
+    <!-- Sentence at the top of the tip page. %1$s: the app's name. -->
+    <string name="coffee_why">%1$s is free, with no ads or tracking. If it makes your days easier, you can buy me a coffee.</string>
+    <!-- Read out for the QR code. -->
+    <string name="coffee_code">A code that opens slowpixels.com/coffee</string>
+    <!-- Line under the QR code. -->
+    <string name="coffee_scan">Scan it with another phone</string>
+    <!-- First line of the credits, in plain type. The next line, in bold, is the name. -->
+    <string name="credits_made_with_love">Made with love for the Mudita Kompakt</string>
+    <!-- Second line of the credits, in bold. -->
+    <string name="credits_by">by David Altizer</string>
+    <!-- Luke 11:9, on three short centred lines (each \n starts one), from a Bible your language's churches know. -->
+    <string name="credits_verse">“Seek and you will find;\nknock and the door\nwill be opened to you.”</string>
+    <!-- Where the verse is from. -->
+    <string name="credits_verse_reference">Luke 11:9</string>
+    <!-- Read out for the arrow at the top left. -->
+    <string name="back">Back</string>
+</resources>

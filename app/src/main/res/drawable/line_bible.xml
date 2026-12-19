@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- YouVersion's Holy Bible: a closed book with its spine, a cross on the cover and the bookmark ribbon.
+     In the Kompakt's own icon style: the launcher-size rounded-square outline with the glyph drawn in black lines, centred. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Mudita's own tile outline (from its 81x81 app icons), scaled like the Mudita-artwork tiles so every tile
+         has the same line weight and corner radius. -->
+    <group android:translateX="18.4" android:translateY="18.4" android:scaleX="0.879" android:scaleY="0.879">
+        <path android:fillColor="#000000" android:fillType="evenOdd"
+            android:pathData="M19.25,2.5C9.999,2.5 2.5,9.999 2.5,19.25V61.75C2.5,71.001 9.999,78.5 19.25,78.5H61.75C71.001,78.5 78.5,71.001 78.5,61.75V19.25C78.5,9.999 71.001,2.5 61.75,2.5H19.25ZM0,19.25C0,8.619 8.619,0 19.25,0H61.75C72.382,0 81,8.619 81,19.25V61.75C81,72.382 72.382,81 61.75,81H19.25C8.619,81 0,72.382 0,61.75V19.25Z" />
+    </group>
+    <!-- Cover and spine. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M43,34 H65 A3,3 0 0 1 68,37 V68 A3,3 0 0 1 65,71 H43 A3,3 0 0 1 40,68 V37 A3,3 0 0 1 43,34 Z M45.5,34 V71" />
+    <!-- The cross. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M57,42 V60 M51.5,47.5 H62.5" />
+    <!-- The ribbon, hanging below the pages. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M59,71 V77 L61.5,75 L64,77 V71" />
+</vector>
